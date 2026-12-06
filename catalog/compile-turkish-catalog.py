@@ -109,6 +109,12 @@ genre_labels = {
 }
 report = Counter()
 publisher_episodes = defaultdict(list)
+publisher_cast = defaultdict(list)
+cast_file = cache / "publisher-cast.tsv"
+if cast_file.exists():
+    with cast_file.open() as file:
+        for sid, ident, label, character, source in csv.reader(file, delimiter="\t"):
+            publisher_cast[int(sid)].append((ident, label, character, source))
 episodes_file = cache / "publisher-episodes.tsv"
 if episodes_file.exists():
     with episodes_file.open() as file:
@@ -225,6 +231,18 @@ for show in sorted(snapshots, key=lambda item: item["id"]):
                 report["Wikidata crew credits"] += 1
     elif alternatives:
         report["Wikidata identity conflicts held"] += 1
+    for ident, label, character, publisher in publisher_cast[sid]:
+        matching_cast = [entry for entry in role_rows.values()
+                         if entry["kind"] == "actor" and folded(entry["name"]) == folded(label)]
+        if matching_cast:
+            continue
+        role = {"id": ident, "kind": "actor", "name": label, "source": publisher}
+        if character:
+            role["character"] = character
+        if ident in existing_profiles:
+            role["profile"] = existing_profiles[ident]
+        role_rows.setdefault((ident, "actor", character), role)
+        report["publisher cast credits"] += 1
     if sid in publisher_crew:
         publisher, directors, writers = publisher_crew[sid]
         for kind, names in (("director", directors), ("writer", writers)):
