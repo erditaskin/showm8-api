@@ -1,0 +1,29 @@
+{
+  "pilot-berkun-oya": {
+    "birthDate": "1977-03-03",
+    "bio": {
+      "tr": "Berkun Oya tiyatro yazarı, senarist ve yönetmen. Ali Atay ile Krek Tiyatro’yu kurdu.",
+      "en": "Berkun Oya is a playwright, screenwriter and director. He co-founded Krek Theatre with Ali Atay."
+    },
+    "sourceUrl": "https://medyapim.com/kisi/berkun-oya/",
+    "sourceLabel": "Med Yapım"
+  },
+  "pilot-hakan-gunday": {
+    "birthDate": "1976-05-29",
+    "bio": {
+      "tr": "Hakan Günday, Şahsiyet’in senaristi ve Kinyas ve Kayra ile Daha romanlarının yazarı.",
+      "en": "Hakan Günday wrote Şahsiyet and the novels Kinyas ve Kayra and Daha."
+    },
+    "sourceUrl": "https://doganyayinlari.com.tr/magaza/oznitelik/yazar/hakan-gunday",
+    "sourceLabel": "Doğan Yayınları"
+  },
+  "pilot-onur-saylak": {
+    "birthDate": "1977-05-12",
+    "bio": {
+      "tr": "Onur Saylak oyuncu ve yönetmen. Babil’de Egemen’i canlandırdı ve Şahsiyet’i yönetti.",
+      "en": "Onur Saylak is an actor and director. He played Egemen in Babil and directed Şahsiyet."
+    },
+    "sourceUrl": "https://www.nowtv.com.tr/onur-saylak-kimdir",
+    "sourceLabel": "NOW"
+  }
+}

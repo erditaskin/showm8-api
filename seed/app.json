@@ -1,0 +1,1607 @@
+{
+  "reference": {
+    "calendar": [
+      {
+        "slug": "fallout",
+        "show": "Fallout",
+        "date": "2026-12-05",
+        "time": "17:30",
+        "network": "Prime Video",
+        "title": "The End",
+        "season": 1,
+        "episode": 1,
+        "color": "#526441",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/599/1499142.jpg"
+      },
+      {
+        "slug": "the-bear",
+        "show": "The Bear",
+        "date": "2026-12-05",
+        "time": "19:00",
+        "network": "FX",
+        "title": "System",
+        "season": 1,
+        "episode": 1,
+        "color": "#3c526f",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/413/1034362.jpg"
+      },
+      {
+        "slug": "severance",
+        "show": "Severance",
+        "date": "2026-12-05",
+        "time": "22:00",
+        "network": "Apple TV",
+        "title": "Hello, Ms. Cobel",
+        "season": 2,
+        "episode": 1,
+        "color": "#42676d",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/552/1381306.jpg"
+      },
+      {
+        "slug": "shogun",
+        "show": "Shōgun",
+        "date": "2026-12-06",
+        "time": "15:30",
+        "network": "FX",
+        "title": "Anjin",
+        "season": 1,
+        "episode": 1,
+        "color": "#493b35",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/506/1265151.jpg"
+      },
+      {
+        "slug": "dark",
+        "show": "Dark",
+        "date": "2026-12-06",
+        "time": "18:00",
+        "network": "Netflix",
+        "title": "Secrets",
+        "season": 1,
+        "episode": 1,
+        "color": "#403b33",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/408/1020106.jpg"
+      },
+      {
+        "slug": "the-last-of-us",
+        "show": "The Last of Us",
+        "date": "2026-12-06",
+        "time": "21:30",
+        "network": "HBO",
+        "title": "Future Days",
+        "season": 2,
+        "episode": 1,
+        "color": "#5b4c38",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/563/1409452.jpg"
+      },
+      {
+        "slug": "better-call-saul",
+        "show": "Better Call Saul",
+        "date": "2026-12-08",
+        "time": "21:00",
+        "network": "AMC",
+        "title": "Wine and Roses",
+        "season": 6,
+        "episode": 1,
+        "color": "#977330",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/405/1013168.jpg"
+      },
+      {
+        "slug": "adolescence",
+        "show": "Adolescence",
+        "date": "2026-12-10",
+        "time": "20:00",
+        "network": "Netflix",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "color": "#47505b",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/558/1395109.jpg"
+      },
+      {
+        "slug": "the-bear",
+        "show": "The Bear",
+        "date": "2026-12-11",
+        "time": "19:00",
+        "network": "FX",
+        "title": "Hands",
+        "season": 1,
+        "episode": 2,
+        "color": "#3c526f",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/465/1164943.jpg"
+      },
+      {
+        "slug": "severance",
+        "show": "Severance",
+        "date": "2026-12-12",
+        "time": "22:00",
+        "network": "Apple TV",
+        "title": "Goodbye, Mrs. Selvig",
+        "season": 2,
+        "episode": 2,
+        "color": "#42676d",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/552/1381307.jpg"
+      },
+      {
+        "slug": "the-last-of-us",
+        "show": "The Last of Us",
+        "date": "2026-12-13",
+        "time": "21:30",
+        "network": "HBO",
+        "title": "Through the Valley",
+        "season": 2,
+        "episode": 2,
+        "color": "#5b4c38",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/567/1417701.jpg"
+      },
+      {
+        "slug": "dark",
+        "show": "Dark",
+        "date": "2026-12-16",
+        "time": "18:00",
+        "network": "Netflix",
+        "title": "Lies",
+        "season": 1,
+        "episode": 2,
+        "color": "#403b33",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/408/1020107.jpg"
+      },
+      {
+        "slug": "bir-baskadir",
+        "show": "Bir Başkadır",
+        "date": "2026-12-18",
+        "time": "20:30",
+        "network": "Netflix",
+        "title": "Bölüm 1",
+        "season": 1,
+        "episode": 1,
+        "color": "#70453f",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/282/707240.jpg"
+      },
+      {
+        "slug": "severance",
+        "show": "Severance",
+        "date": "2026-12-19",
+        "time": "22:00",
+        "network": "Apple TV",
+        "title": "Who Is Alive?",
+        "season": 2,
+        "episode": 3,
+        "color": "#42676d",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/553/1384260.jpg"
+      },
+      {
+        "slug": "the-bear",
+        "show": "The Bear",
+        "date": "2027-01-02",
+        "time": "19:00",
+        "network": "FX",
+        "title": "Brigade",
+        "season": 1,
+        "episode": 3,
+        "color": "#3c526f",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/465/1164944.jpg"
+      }
+    ],
+    "home": {
+      "watchNext": [
+        {
+          "show": {
+            "slug": "severance",
+            "title": "Severance",
+            "year": 2022,
+            "genre": "Bilim kurgu",
+            "rating": "8,7",
+            "poster": "https://image.tmdb.org/t/p/w500/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
+            "color": "#42676d",
+            "episode": "Hello, Ms. Cobel",
+            "season": 2,
+            "number": 1
+          },
+          "network": "Apple TV"
+        },
+        {
+          "show": {
+            "slug": "the-last-of-us",
+            "title": "The Last of Us",
+            "year": 2023,
+            "genre": "Drama",
+            "rating": "8,6",
+            "poster": "https://image.tmdb.org/t/p/w500/uDgy6hyPd82kOHh6I95FLtLnj6p.jpg",
+            "color": "#5b4c38",
+            "episode": "Future Days",
+            "season": 2,
+            "number": 1
+          },
+          "network": "HBO"
+        },
+        {
+          "show": {
+            "slug": "fallout",
+            "title": "Fallout",
+            "year": 2024,
+            "genre": "Bilim kurgu",
+            "rating": "8,4",
+            "poster": "https://static.tvmaze.com/uploads/images/original_untouched/599/1499142.jpg",
+            "color": "#526441",
+            "episode": "The End",
+            "season": 1,
+            "number": 1
+          },
+          "network": "Prime Video"
+        }
+      ],
+      "notStarted": [
+        {
+          "show": {
+            "slug": "the-bear",
+            "title": "The Bear",
+            "year": 2022,
+            "genre": "Drama",
+            "rating": "8,5",
+            "poster": "https://image.tmdb.org/t/p/w500/sHFlbKS3WLqMnp9t2ghADIJFnuQ.jpg",
+            "color": "#3c526f",
+            "episode": "System",
+            "season": 1,
+            "number": 1
+          },
+          "network": "FX"
+        },
+        {
+          "show": {
+            "slug": "dark",
+            "title": "Dark",
+            "year": 2017,
+            "genre": "Gizem",
+            "rating": "8,7",
+            "poster": "https://image.tmdb.org/t/p/w500/apbrbWs8M9lyOpJYU5WXrpFbk1Z.jpg",
+            "color": "#403b33",
+            "episode": "Secrets",
+            "season": 1,
+            "number": 1
+          },
+          "network": "Netflix"
+        },
+        {
+          "show": {
+            "slug": "adolescence",
+            "title": "Adolescence",
+            "year": 2025,
+            "genre": "Suç",
+            "rating": "8,2",
+            "poster": "https://static.tvmaze.com/uploads/images/original_untouched/558/1395109.jpg",
+            "color": "#47505b",
+            "episode": "Episode 1",
+            "season": 1,
+            "number": 1
+          },
+          "network": "Netflix"
+        },
+        {
+          "show": {
+            "slug": "shogun",
+            "title": "Shōgun",
+            "year": 2024,
+            "genre": "Tarih",
+            "rating": "8,6",
+            "poster": "https://static.tvmaze.com/uploads/images/original_untouched/506/1265637.jpg",
+            "color": "#493b35",
+            "episode": "Anjin",
+            "season": 1,
+            "number": 1
+          },
+          "network": "FX"
+        }
+      ]
+    },
+    "credits": {
+      "sahsiyet": [
+        {
+          "id": "haluk-bilginer",
+          "name": "Haluk Bilginer",
+          "kind": "actor",
+          "character": "Agâh Beyoğlu"
+        },
+        {
+          "id": "cansu-dere",
+          "name": "Cansu Dere",
+          "kind": "actor",
+          "character": "Nevra Elmas"
+        },
+        {
+          "id": "onur-saylak",
+          "name": "Onur Saylak",
+          "kind": "director"
+        },
+        {
+          "id": "hakan-gunday",
+          "name": "Hakan Günday",
+          "kind": "writer"
+        }
+      ],
+      "masum": [
+        {
+          "id": "haluk-bilginer",
+          "name": "Haluk Bilginer",
+          "kind": "actor",
+          "character": "Cevdet"
+        },
+        {
+          "id": "ali-atay",
+          "name": "Ali Atay",
+          "kind": "actor",
+          "character": "Yusuf"
+        },
+        {
+          "id": "seren-yuce",
+          "name": "Seren Yüce",
+          "kind": "director"
+        },
+        {
+          "id": "berkun-oya",
+          "name": "Berkun Oya",
+          "kind": "writer"
+        }
+      ],
+      "severance": [
+        {
+          "id": "adam-scott",
+          "name": "Adam Scott",
+          "kind": "actor",
+          "character": "Mark Scout"
+        },
+        {
+          "id": "britt-lower",
+          "name": "Britt Lower",
+          "kind": "actor",
+          "character": "Helly Riggs"
+        },
+        {
+          "id": "ben-stiller",
+          "name": "Ben Stiller",
+          "kind": "director"
+        },
+        {
+          "id": "dan-erickson",
+          "name": "Dan Erickson",
+          "kind": "writer"
+        }
+      ],
+      "the-bear": [
+        {
+          "id": "jeremy-allen-white",
+          "name": "Jeremy Allen White",
+          "kind": "actor",
+          "character": "Carmy Berzatto"
+        },
+        {
+          "id": "ayo-edebiri",
+          "name": "Ayo Edebiri",
+          "kind": "actor",
+          "character": "Sydney Adamu"
+        },
+        {
+          "id": "christopher-storer",
+          "name": "Christopher Storer",
+          "kind": "director"
+        },
+        {
+          "id": "christopher-storer",
+          "name": "Christopher Storer",
+          "kind": "writer"
+        }
+      ],
+      "the-last-of-us": [
+        {
+          "id": "pedro-pascal",
+          "name": "Pedro Pascal",
+          "kind": "actor",
+          "character": "Joel Miller"
+        },
+        {
+          "id": "bella-ramsey",
+          "name": "Bella Ramsey",
+          "kind": "actor",
+          "character": "Ellie Williams"
+        },
+        {
+          "id": "craig-mazin",
+          "name": "Craig Mazin",
+          "kind": "director"
+        },
+        {
+          "id": "neil-druckmann",
+          "name": "Neil Druckmann",
+          "kind": "writer"
+        }
+      ],
+      "bir-baskadir": [
+        {
+          "id": "oyku-karayel",
+          "name": "Öykü Karayel",
+          "kind": "actor",
+          "character": "Meryem"
+        },
+        {
+          "id": "fatih-artman",
+          "name": "Fatih Artman",
+          "kind": "actor",
+          "character": "Yasin"
+        },
+        {
+          "id": "berkun-oya",
+          "name": "Berkun Oya",
+          "kind": "director"
+        },
+        {
+          "id": "berkun-oya",
+          "name": "Berkun Oya",
+          "kind": "writer"
+        }
+      ],
+      "dark": [
+        {
+          "id": "louis-hofmann",
+          "name": "Louis Hofmann",
+          "kind": "actor",
+          "character": "Jonas"
+        },
+        {
+          "id": "baran-bo-odar",
+          "name": "Baran bo Odar",
+          "kind": "director"
+        },
+        {
+          "id": "jantje-friese",
+          "name": "Jantje Friese",
+          "kind": "writer"
+        }
+      ],
+      "better-call-saul": [
+        {
+          "id": "bob-odenkirk",
+          "name": "Bob Odenkirk",
+          "kind": "actor",
+          "character": "Jimmy McGill"
+        },
+        {
+          "id": "rhea-seehorn",
+          "name": "Rhea Seehorn",
+          "kind": "actor",
+          "character": "Kim Wexler"
+        },
+        {
+          "id": "peter-gould",
+          "name": "Peter Gould",
+          "kind": "director"
+        },
+        {
+          "id": "vince-gilligan",
+          "name": "Vince Gilligan",
+          "kind": "writer"
+        }
+      ],
+      "shogun": [
+        {
+          "id": "hiroyuki-sanada",
+          "name": "Hiroyuki Sanada",
+          "kind": "actor",
+          "character": "Yoshii Toranaga"
+        },
+        {
+          "id": "anna-sawai",
+          "name": "Anna Sawai",
+          "kind": "actor",
+          "character": "Toda Mariko"
+        },
+        {
+          "id": "frederick-e-o-toye",
+          "name": "Frederick E. O. Toye",
+          "kind": "director"
+        },
+        {
+          "id": "rachel-kondo",
+          "name": "Rachel Kondo",
+          "kind": "writer"
+        }
+      ],
+      "fallout": [
+        {
+          "id": "ella-purnell",
+          "name": "Ella Purnell",
+          "kind": "actor",
+          "character": "Lucy MacLean"
+        },
+        {
+          "id": "walton-goggins",
+          "name": "Walton Goggins",
+          "kind": "actor",
+          "character": "The Ghoul"
+        },
+        {
+          "id": "jonathan-nolan",
+          "name": "Jonathan Nolan",
+          "kind": "director"
+        },
+        {
+          "id": "geneva-robertson-dworet",
+          "name": "Geneva Robertson-Dworet",
+          "kind": "writer"
+        }
+      ],
+      "adolescence": [
+        {
+          "id": "stephen-graham",
+          "name": "Stephen Graham",
+          "kind": "actor",
+          "character": "Eddie Miller"
+        },
+        {
+          "id": "philip-barantini",
+          "name": "Philip Barantini",
+          "kind": "director"
+        },
+        {
+          "id": "jack-thorne",
+          "name": "Jack Thorne",
+          "kind": "writer"
+        },
+        {
+          "id": "stephen-graham",
+          "name": "Stephen Graham",
+          "kind": "writer"
+        }
+      ],
+      "arrival": [
+        {
+          "id": "amy-adams",
+          "name": "Amy Adams",
+          "kind": "actor",
+          "character": "Louise Banks"
+        },
+        {
+          "id": "denis-villeneuve",
+          "name": "Denis Villeneuve",
+          "kind": "director"
+        },
+        {
+          "id": "eric-heisserer",
+          "name": "Eric Heisserer",
+          "kind": "writer"
+        }
+      ],
+      "perfect-days": [
+        {
+          "id": "koji-yakusho",
+          "name": "Kōji Yakusho",
+          "kind": "actor",
+          "character": "Hirayama"
+        },
+        {
+          "id": "wim-wenders",
+          "name": "Wim Wenders",
+          "kind": "director"
+        },
+        {
+          "id": "wim-wenders",
+          "name": "Wim Wenders",
+          "kind": "writer"
+        }
+      ],
+      "dune-part-two": [
+        {
+          "id": "denis-villeneuve",
+          "name": "Denis Villeneuve",
+          "kind": "director"
+        },
+        {
+          "id": "denis-villeneuve",
+          "name": "Denis Villeneuve",
+          "kind": "writer"
+        }
+      ],
+      "bottoms": [
+        {
+          "id": "ayo-edebiri",
+          "name": "Ayo Edebiri",
+          "kind": "actor",
+          "character": "Josie"
+        }
+      ],
+      "burning-days": [
+        {
+          "id": "fatih-artman",
+          "name": "Fatih Artman",
+          "kind": "actor",
+          "character": "Şahin"
+        }
+      ]
+    },
+    "films": [
+      {
+        "slug": "arrival",
+        "title": "Arrival",
+        "year": 2016
+      },
+      {
+        "slug": "perfect-days",
+        "title": "Perfect Days",
+        "year": 2023
+      },
+      {
+        "slug": "dune-part-two",
+        "title": "Dune: Part Two",
+        "year": 2024
+      },
+      {
+        "slug": "bottoms",
+        "title": "Bottoms",
+        "year": 2023
+      },
+      {
+        "slug": "burning-days",
+        "title": "Kurak Günler",
+        "year": 2022
+      }
+    ],
+    "people": [
+      {
+        "id": "ece",
+        "name": "eceizliyor",
+        "fullName": "Ece Yılmaz",
+        "shareName": true,
+        "handle": "@eceizliyor",
+        "initials": "EY",
+        "tone": "lavender",
+        "bio": "Bilim kurgu ve mini dizilere zaafım var."
+      },
+      {
+        "id": "mert",
+        "name": "mertk",
+        "fullName": "Mert Kaya",
+        "shareName": false,
+        "handle": "@mertk",
+        "initials": "MK",
+        "tone": "mint",
+        "bio": "Dizi finalinden sonra jeneriği sonuna kadar izlerim."
+      },
+      {
+        "id": "deniz",
+        "name": "denizar",
+        "fullName": "Deniz Arslan",
+        "shareName": false,
+        "handle": "@denizar",
+        "initials": "DA",
+        "tone": "peach",
+        "bio": "İyi bir polisiye her zaman listemde."
+      },
+      {
+        "id": "selin",
+        "name": "selind",
+        "fullName": "Selin Demir",
+        "shareName": true,
+        "handle": "@selind",
+        "initials": "SD",
+        "tone": "lavender",
+        "bio": "Bir bölüm daha."
+      },
+      {
+        "id": "irem",
+        "name": "iremizliyor",
+        "fullName": "İrem Aydın",
+        "shareName": false,
+        "handle": "@iremizliyor",
+        "initials": "İA",
+        "tone": "mint",
+        "bio": "Kısa diziler ve iyi soundtrack’ler."
+      },
+      {
+        "id": "can",
+        "name": "candas",
+        "fullName": "Can Daş",
+        "shareName": false,
+        "handle": "@candas",
+        "initials": "CD",
+        "tone": "peach",
+        "bio": "Her hafta bir bölüm."
+      }
+    ],
+    "memberActivity": {
+      "ece": [
+        {
+          "id": "ec1",
+          "target": {
+            "slug": "severance",
+            "season": 2,
+            "episode": 1
+          },
+          "date": "2026-12-05T17:00:00.000Z",
+          "kind": "watch"
+        },
+        {
+          "id": "ec2",
+          "target": {
+            "slug": "severance",
+            "season": 2,
+            "episode": 1
+          },
+          "date": "2026-12-04T17:00:00.000Z",
+          "kind": "rating",
+          "score": 9
+        },
+        {
+          "id": "ec3",
+          "target": {
+            "slug": "severance",
+            "season": 2,
+            "episode": 1
+          },
+          "date": "2026-12-04T17:00:00.000Z",
+          "kind": "reaction",
+          "reaction": "shocked"
+        },
+        {
+          "id": "ec4",
+          "target": {
+            "slug": "fallout"
+          },
+          "date": "2026-11-26T17:00:00.000Z",
+          "kind": "rating",
+          "score": 8
+        },
+        {
+          "id": "ec5",
+          "target": {
+            "slug": "dark",
+            "season": 2,
+            "episode": 1
+          },
+          "date": "2026-11-13T17:00:00.000Z",
+          "kind": "comment",
+          "body": "Bu bölümde ayrıntıların nasıl birbirine bağlandığını izlemek çok iyi hissettirdi.",
+          "spoiler": false
+        },
+        {
+          "id": "ec6",
+          "target": {
+            "slug": "dark",
+            "season": 2,
+            "episode": 1
+          },
+          "date": "2026-10-24T17:00:00.000Z",
+          "kind": "watch"
+        }
+      ],
+      "mert": [
+        {
+          "id": "me1",
+          "target": {
+            "slug": "the-bear",
+            "season": 1,
+            "episode": 2
+          },
+          "date": "2026-12-05T17:00:00.000Z",
+          "kind": "watch"
+        },
+        {
+          "id": "me2",
+          "target": {
+            "slug": "the-bear",
+            "season": 1,
+            "episode": 2
+          },
+          "date": "2026-12-05T17:00:00.000Z",
+          "kind": "rating",
+          "score": 8
+        },
+        {
+          "id": "me3",
+          "target": {
+            "slug": "the-bear"
+          },
+          "date": "2026-12-04T17:00:00.000Z",
+          "kind": "rating",
+          "score": 9
+        },
+        {
+          "id": "me4",
+          "target": {
+            "slug": "the-bear",
+            "season": 1,
+            "episode": 1
+          },
+          "date": "2026-12-04T17:00:00.000Z",
+          "kind": "reaction",
+          "reaction": "excited"
+        },
+        {
+          "id": "me5",
+          "target": {
+            "slug": "better-call-saul",
+            "season": 6,
+            "episode": 1
+          },
+          "date": "2026-11-22T17:00:00.000Z",
+          "kind": "comment",
+          "body": "Son sahnedeki ev ve eşyalar, ilk sezonu tekrar izleme isteği uyandırdı.",
+          "spoiler": true
+        },
+        {
+          "id": "me6",
+          "target": {
+            "slug": "shogun",
+            "season": 1
+          },
+          "date": "2026-11-07T17:00:00.000Z",
+          "kind": "rating",
+          "score": 9
+        },
+        {
+          "id": "me7",
+          "target": {
+            "slug": "the-bear",
+            "season": 1,
+            "episode": 1
+          },
+          "date": "2026-10-21T17:00:00.000Z",
+          "kind": "comment",
+          "body": "İlk bölüm mutfağın temposunu daha ilk dakikada hissettiriyor.",
+          "spoiler": false
+        },
+        {
+          "id": "me8",
+          "target": {
+            "slug": "shogun",
+            "season": 1,
+            "episode": 1
+          },
+          "date": "2026-10-08T17:00:00.000Z",
+          "kind": "watch"
+        }
+      ],
+      "deniz": [
+        {
+          "id": "de1",
+          "target": {
+            "slug": "the-last-of-us",
+            "season": 2,
+            "episode": 1
+          },
+          "date": "2026-12-05T17:00:00.000Z",
+          "kind": "rating",
+          "score": 9
+        },
+        {
+          "id": "de2",
+          "target": {
+            "slug": "adolescence",
+            "season": 1,
+            "episode": 1
+          },
+          "date": "2026-12-04T17:00:00.000Z",
+          "kind": "reaction",
+          "reaction": "sad"
+        },
+        {
+          "id": "de3",
+          "target": {
+            "slug": "adolescence",
+            "season": 1,
+            "episode": 1
+          },
+          "date": "2026-12-03T17:00:00.000Z",
+          "kind": "watch"
+        },
+        {
+          "id": "de4",
+          "target": {
+            "slug": "the-last-of-us",
+            "season": 2,
+            "episode": 1
+          },
+          "date": "2026-10-26T17:00:00.000Z",
+          "kind": "comment",
+          "body": "Bölümün sessiz anları aksiyon kadar etkiliydi.",
+          "spoiler": false
+        }
+      ],
+      "selin": [
+        {
+          "id": "se1",
+          "target": {
+            "slug": "better-call-saul"
+          },
+          "date": "2026-12-05T17:00:00.000Z",
+          "kind": "rating",
+          "score": 10
+        },
+        {
+          "id": "se2",
+          "target": {
+            "slug": "bir-baskadir",
+            "season": 1,
+            "episode": 1
+          },
+          "date": "2026-12-04T17:00:00.000Z",
+          "kind": "watch"
+        },
+        {
+          "id": "se3",
+          "target": {
+            "slug": "bir-baskadir",
+            "season": 1,
+            "episode": 1
+          },
+          "date": "2026-12-03T17:00:00.000Z",
+          "kind": "comment",
+          "body": "Diyaloglar fazla gerçek hissettirdi. Yavaş temposu da çok yakışmış.",
+          "spoiler": false
+        },
+        {
+          "id": "se4",
+          "target": {
+            "slug": "dark",
+            "season": 1,
+            "episode": 3
+          },
+          "date": "2026-10-01T17:00:00.000Z",
+          "kind": "reaction",
+          "reaction": "confused"
+        }
+      ],
+      "irem": [
+        {
+          "id": "ir1",
+          "target": {
+            "slug": "adolescence",
+            "season": 1,
+            "episode": 1
+          },
+          "date": "2026-12-03T17:00:00.000Z",
+          "kind": "rating",
+          "score": 9
+        },
+        {
+          "id": "ir2",
+          "target": {
+            "slug": "shogun",
+            "season": 1,
+            "episode": 1
+          },
+          "date": "2026-11-19T17:00:00.000Z",
+          "kind": "watch"
+        }
+      ],
+      "can": [
+        {
+          "id": "ca1",
+          "target": {
+            "slug": "fallout",
+            "season": 1,
+            "episode": 1
+          },
+          "date": "2026-12-02T17:00:00.000Z",
+          "kind": "reaction",
+          "reaction": "excited"
+        },
+        {
+          "id": "ca2",
+          "target": {
+            "slug": "dark",
+            "season": 1,
+            "episode": 2
+          },
+          "date": "2026-11-24T17:00:00.000Z",
+          "kind": "watch"
+        }
+      ]
+    },
+    "memberActivityVisibility": {
+      "ece": "public",
+      "mert": "friendsVisibility",
+      "deniz": "friendsVisibility",
+      "selin": "public",
+      "irem": "public",
+      "can": "public"
+    },
+    "memberLists": {
+      "ece": [
+        {
+          "title": "Gerçeklikle oynayan diziler",
+          "titleEn": "Shows that bend reality",
+          "slugs": [
+            "severance",
+            "dark",
+            "fallout"
+          ]
+        }
+      ],
+      "mert": [
+        {
+          "title": "Tekrar izlerim",
+          "titleEn": "I’d watch these again",
+          "slugs": [
+            "the-bear",
+            "better-call-saul",
+            "shogun"
+          ]
+        },
+        {
+          "title": "Hafta sonuna ayırdıklarım",
+          "titleEn": "Saved for the weekend",
+          "slugs": [
+            "fallout",
+            "the-last-of-us"
+          ]
+        }
+      ],
+      "deniz": [
+        {
+          "title": "Kısa ama etkili",
+          "titleEn": "Short but memorable",
+          "slugs": [
+            "adolescence",
+            "bir-baskadir"
+          ]
+        }
+      ],
+      "selin": [
+        {
+          "title": "Karakterleri için izlediklerim",
+          "titleEn": "Here for the characters",
+          "slugs": [
+            "better-call-saul",
+            "bir-baskadir",
+            "the-bear"
+          ]
+        }
+      ],
+      "irem": [
+        {
+          "title": "Kısa diziler",
+          "titleEn": "Short series",
+          "slugs": [
+            "adolescence",
+            "bir-baskadir"
+          ]
+        }
+      ],
+      "can": [
+        {
+          "title": "Bir bölüm daha",
+          "titleEn": "One more episode",
+          "slugs": [
+            "fallout",
+            "dark"
+          ]
+        }
+      ]
+    },
+    "episodeRatings": [
+      {
+        "score": 2,
+        "key": "poor",
+        "share": 1
+      },
+      {
+        "score": 4,
+        "key": "okay",
+        "share": 2
+      },
+      {
+        "score": 6,
+        "key": "good",
+        "share": 8
+      },
+      {
+        "score": 8,
+        "key": "great",
+        "share": 34
+      },
+      {
+        "score": 10,
+        "key": "wow",
+        "share": 55
+      }
+    ],
+    "episodeReactions": [
+      {
+        "key": "happy",
+        "emoji": "😄",
+        "share": 12
+      },
+      {
+        "key": "confused",
+        "emoji": "😕",
+        "share": 9
+      },
+      {
+        "key": "sad",
+        "emoji": "😢",
+        "share": 10
+      },
+      {
+        "key": "scared",
+        "emoji": "😨",
+        "share": 4
+      },
+      {
+        "key": "frustrated",
+        "emoji": "😡",
+        "share": 6
+      },
+      {
+        "key": "shocked",
+        "emoji": "😮",
+        "share": 32
+      },
+      {
+        "key": "excited",
+        "emoji": "😆",
+        "share": 25
+      },
+      {
+        "key": "bored",
+        "emoji": "😒",
+        "share": 2
+      }
+    ],
+    "diary": [
+      {
+        "id": "fallout-2026-12-04",
+        "title": "Fallout",
+        "date": "2026-12-04",
+        "kind": "series",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/599/1499142.jpg",
+        "subtitle": "S01 · E01",
+        "href": "/shows/fallout/seasons/1/episodes/1"
+      },
+      {
+        "id": "the-last-of-us-2026-12-03",
+        "title": "The Last of Us",
+        "date": "2026-12-03",
+        "kind": "series",
+        "image": "https://image.tmdb.org/t/p/w500/uDgy6hyPd82kOHh6I95FLtLnj6p.jpg",
+        "subtitle": "S02 · E01",
+        "href": "/shows/the-last-of-us/seasons/2/episodes/1"
+      },
+      {
+        "id": "better-call-saul-2026-11-21",
+        "title": "Better Call Saul",
+        "date": "2026-11-21",
+        "kind": "series",
+        "image": "https://image.tmdb.org/t/p/w500/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg",
+        "subtitle": "S06 · E01",
+        "href": "/shows/better-call-saul/seasons/6/episodes/1"
+      },
+      {
+        "title": "Arrival",
+        "href": "/films/arrival",
+        "kind": "film",
+        "date": "2026-11-03",
+        "id": "Arrival-2026-11-03"
+      },
+      {
+        "id": "severance-2026-07-29",
+        "title": "Severance",
+        "date": "2026-07-29",
+        "kind": "series",
+        "image": "https://image.tmdb.org/t/p/w500/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
+        "subtitle": "S01 · E01",
+        "href": "/shows/severance/seasons/1/episodes/1"
+      },
+      {
+        "title": "Perfect Days",
+        "href": "/films/perfect-days",
+        "kind": "film",
+        "date": "2026-07-27",
+        "id": "Perfect Days-2026-07-27"
+      },
+      {
+        "id": "the-bear-2026-07-25",
+        "title": "The Bear",
+        "date": "2026-07-25",
+        "kind": "series",
+        "image": "https://image.tmdb.org/t/p/w500/sHFlbKS3WLqMnp9t2ghADIJFnuQ.jpg",
+        "subtitle": "S01 · E02",
+        "href": "/shows/the-bear/seasons/1/episodes/2"
+      },
+      {
+        "id": "bir-baskadir-2026-07-22",
+        "title": "Bir Başkadır",
+        "date": "2026-07-22",
+        "kind": "series",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/282/707240.jpg",
+        "subtitle": "S01 · E01",
+        "href": "/shows/bir-baskadir/seasons/1/episodes/1"
+      },
+      {
+        "title": "Spirited Away",
+        "kind": "anime",
+        "date": "2026-07-20",
+        "id": "Spirited Away-2026-07-20"
+      },
+      {
+        "id": "dark-2026-07-18",
+        "title": "Dark",
+        "date": "2026-07-18",
+        "kind": "series",
+        "image": "https://image.tmdb.org/t/p/w500/apbrbWs8M9lyOpJYU5WXrpFbk1Z.jpg",
+        "subtitle": "S01 · E02",
+        "href": "/shows/dark/seasons/1/episodes/2"
+      },
+      {
+        "title": "Blue Planet II",
+        "kind": "other",
+        "date": "2026-07-14",
+        "id": "Blue Planet II-2026-07-14"
+      },
+      {
+        "id": "shogun-2026-07-10",
+        "title": "Shōgun",
+        "date": "2026-07-10",
+        "kind": "series",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/506/1265637.jpg",
+        "subtitle": "S01 · E01",
+        "href": "/shows/shogun/seasons/1/episodes/1"
+      },
+      {
+        "id": "adolescence-2026-07-05",
+        "title": "Adolescence",
+        "date": "2026-07-05",
+        "kind": "series",
+        "image": "https://static.tvmaze.com/uploads/images/original_untouched/558/1395109.jpg",
+        "subtitle": "S01 · E01",
+        "href": "/shows/adolescence/seasons/1/episodes/1"
+      },
+      {
+        "title": "Cowboy Bebop",
+        "kind": "anime",
+        "date": "2025-12-18",
+        "id": "Cowboy Bebop-2025-12-18"
+      }
+    ],
+    "stills": {
+      "severance": {
+        "1:1": "https://static.tvmaze.com/uploads/images/original_untouched/396/991497.jpg",
+        "1:2": "https://static.tvmaze.com/uploads/images/original_untouched/396/991498.jpg",
+        "1:3": "https://static.tvmaze.com/uploads/images/original_untouched/396/991499.jpg",
+        "2:1": "https://static.tvmaze.com/uploads/images/original_untouched/552/1381306.jpg",
+        "2:2": "https://static.tvmaze.com/uploads/images/original_untouched/552/1381307.jpg",
+        "2:3": "https://static.tvmaze.com/uploads/images/original_untouched/553/1384260.jpg"
+      },
+      "the-bear": {
+        "1:1": "https://static.tvmaze.com/uploads/images/original_untouched/413/1034362.jpg",
+        "1:2": "https://static.tvmaze.com/uploads/images/original_untouched/465/1164943.jpg",
+        "1:3": "https://static.tvmaze.com/uploads/images/original_untouched/465/1164944.jpg",
+        "2:1": "https://static.tvmaze.com/uploads/images/original_untouched/465/1164933.jpg",
+        "2:2": "https://static.tvmaze.com/uploads/images/original_untouched/465/1162969.jpg"
+      },
+      "the-last-of-us": {
+        "1:1": "https://static.tvmaze.com/uploads/images/original_untouched/442/1106184.jpg",
+        "1:2": "https://static.tvmaze.com/uploads/images/original_untouched/443/1108478.jpg",
+        "2:1": "https://static.tvmaze.com/uploads/images/original_untouched/563/1409452.jpg",
+        "2:2": "https://static.tvmaze.com/uploads/images/original_untouched/567/1417701.jpg"
+      },
+      "better-call-saul": {
+        "1:1": "https://static.tvmaze.com/uploads/images/original_untouched/399/998482.jpg",
+        "1:2": "https://static.tvmaze.com/uploads/images/original_untouched/399/998483.jpg",
+        "6:1": "https://static.tvmaze.com/uploads/images/original_untouched/405/1013168.jpg"
+      },
+      "shogun": {
+        "1:1": "https://static.tvmaze.com/uploads/images/original_untouched/506/1265151.jpg"
+      },
+      "dark": {
+        "1:1": "https://static.tvmaze.com/uploads/images/original_untouched/408/1020106.jpg",
+        "1:2": "https://static.tvmaze.com/uploads/images/original_untouched/408/1020107.jpg",
+        "1:3": "https://static.tvmaze.com/uploads/images/original_untouched/408/1020108.jpg",
+        "2:1": "https://static.tvmaze.com/uploads/images/original_untouched/202/506564.jpg",
+        "2:2": "https://static.tvmaze.com/uploads/images/original_untouched/408/1020119.jpg"
+      }
+    }
+  },
+  "viewer": {
+    "lists": [
+      {
+        "id": "bir-bolum-daha",
+        "name": "Bir bölüm daha",
+        "description": "Bölüm bitince durmanın zor olduğu diziler.",
+        "visibility": "public",
+        "shows": [
+          "severance",
+          "dark",
+          "the-bear"
+        ]
+      },
+      {
+        "id": "hafta-sonu",
+        "name": "Hafta sonu listesi",
+        "description": "Sıradaki hafta sonuna sakladıklarım.",
+        "visibility": "private",
+        "shows": [
+          "fallout",
+          "adolescence"
+        ]
+      },
+      {
+        "id": "yerli-ve-yabanci",
+        "name": "Farklı dünyalar",
+        "description": "Farklı şehirler, dönemler ve atmosferler.",
+        "visibility": "public",
+        "shows": [
+          "bir-baskadir",
+          "shogun",
+          "dark"
+        ]
+      },
+      {
+        "id": "bitirdiklerim",
+        "name": "Bitirdiklerim",
+        "description": "Son bölümden sonra dönüp tekrar düşündüklerim.",
+        "visibility": "private",
+        "shows": [
+          "better-call-saul",
+          "bir-baskadir",
+          "adolescence"
+        ]
+      }
+    ],
+    "profile": {
+      "username": "adadizi",
+      "shareName": false,
+      "name": "Ada Yıldız",
+      "bio": "Dizi günlüklerim, yarım bıraktıklarım ve bir bölüm daha dediklerim.",
+      "profile": "public",
+      "activity": "friendsVisibility",
+      "lists": "private"
+    },
+    "notification-prefs": {
+      "notifyActivity": true,
+      "notifyAiring": true,
+      "notifyMessages": true
+    },
+    "notifications-read": [],
+    "watch-status": {
+      "severance": {
+        "status": "watching",
+        "manual": false
+      },
+      "the-last-of-us": {
+        "status": "watching",
+        "manual": false
+      },
+      "better-call-saul": {
+        "status": "completed",
+        "manual": false
+      },
+      "the-bear": {
+        "status": "not-started",
+        "manual": false
+      },
+      "dark": {
+        "status": "not-started",
+        "manual": false
+      },
+      "adolescence": {
+        "status": "not-started",
+        "manual": false
+      },
+      "shogun": {
+        "status": "paused",
+        "manual": false
+      },
+      "fallout": {
+        "status": "watching",
+        "manual": false
+      },
+      "bir-baskadir": {
+        "status": "completed",
+        "manual": false
+      }
+    },
+    "profile-activity": [
+      {
+        "id": "rating:dark",
+        "target": {
+          "slug": "dark"
+        },
+        "date": "2026-12-05T17:00:00.000Z",
+        "kind": "rating",
+        "score": 8
+      },
+      {
+        "id": "watch:severance:1:3",
+        "target": {
+          "slug": "severance",
+          "season": 1,
+          "episode": 3
+        },
+        "date": "2026-12-04T17:00:00.000Z",
+        "kind": "watch"
+      },
+      {
+        "id": "reaction:the-bear:1:2",
+        "target": {
+          "slug": "the-bear",
+          "season": 1,
+          "episode": 2
+        },
+        "date": "2026-11-03T17:00:00.000Z",
+        "kind": "reaction",
+        "reaction": "excited"
+      },
+      {
+        "id": "sample-comment",
+        "target": {
+          "slug": "severance",
+          "season": 1,
+          "episode": 1
+        },
+        "date": "2026-10-17T17:00:00.000Z",
+        "kind": "comment",
+        "body": "Açılış bölümünün atmosferi çok iyi kurulmuş.",
+        "spoiler": false
+      }
+    ],
+    "feed-likes": [],
+    "corrections": [
+      {
+        "id": "sample-1",
+        "show": "dark",
+        "kind": "episode",
+        "current": "Episode 1",
+        "proposed": "Secrets",
+        "description": "Bölüm adı önerisi.",
+        "evidence": "",
+        "status": "reviewing"
+      }
+    ],
+    "reports": [
+      {
+        "id": "report-1",
+        "subject": "Severance · Bölüm yorumu",
+        "reason": "Yorum spoiler olarak işaretlenmemiş.",
+        "resolved": false
+      }
+    ]
+  },
+  "social": {
+    "relationships": {
+      "ece": "friend",
+      "mert": "friend",
+      "deniz": "incoming",
+      "selin": "outgoing"
+    },
+    "chats": {
+      "ece": [
+        {
+          "id": "first",
+          "at": "2026-12-01T16:15:00Z",
+          "from": "member",
+          "body": "Severance’a başlayabildin mi? İlk bölümden sonra konuşalım."
+        },
+        {
+          "id": "second",
+          "at": "2026-12-01T16:19:00Z",
+          "from": "me",
+          "body": "Bu akşam izleme listemde!"
+        },
+        {
+          "id": "ece-3",
+          "at": "2026-12-03T17:10:00Z",
+          "from": "member",
+          "body": "Bence en güzeli hiçbir şey okumadan başlamak. Ben de ikinci sezona geçtim."
+        },
+        {
+          "id": "ece-4",
+          "at": "2026-12-03T17:24:00Z",
+          "from": "me",
+          "body": "O zaman izleyince bölüm sayfasında konuşuruz."
+        },
+        {
+          "id": "ece-5",
+          "at": "2026-12-05T18:23:00Z",
+          "from": "member",
+          "body": "Bu arada listeme Dark ve Fallout’u da ekledim."
+        }
+      ],
+      "mert": [
+        {
+          "id": "third",
+          "at": "2026-11-29T12:42:00Z",
+          "from": "member",
+          "body": "The Bear’ı listeme ekledim. Öneri için teşekkürler."
+        },
+        {
+          "id": "mert-2",
+          "at": "2026-11-29T12:47:00Z",
+          "from": "me",
+          "body": "İlk bölüm yarım saat, denemek için iyi bir seçim."
+        },
+        {
+          "id": "mert-3",
+          "at": "2026-12-02T19:08:00Z",
+          "from": "member",
+          "body": "Bitirdim bile. O mutfak sahnelerinden sonra hâlâ acele ediyormuşum gibi hissediyorum."
+        },
+        {
+          "id": "mert-4",
+          "at": "2026-12-03T16:19:00Z",
+          "from": "me",
+          "body": "İkinci bölüm daha da iyi. Sonra Shōgun’a da bir bak."
+        }
+      ]
+    },
+    "notifications": [
+      {
+        "id": "mention",
+        "title": "@mertk bir bölüm yorumunda senden bahsetti.",
+        "titleEn": "@mertk mentioned you in an episode comment.",
+        "time": "15 dk önce",
+        "href": "/shows/the-bear/seasons/1/episodes/2#discussion-title"
+      },
+      {
+        "id": "friend",
+        "titleEn": "@denizar sent you a friend request.",
+        "title": "@denizar arkadaşlık isteği gönderdi.",
+        "time": "25 dk önce",
+        "href": "/friends"
+      },
+      {
+        "id": "episode",
+        "titleEn": "A Severance episode was added to the sample schedule.",
+        "title": "Severance için örnek yayın takvimine yeni bölüm eklendi.",
+        "time": "1 sa önce",
+        "href": "/calendar"
+      },
+      {
+        "id": "comment",
+        "titleEn": "@eceizliyor replied to your episode comment.",
+        "title": "@eceizliyor bölüm yorumuna yanıt verdi.",
+        "time": "2 sa önce",
+        "href": "/shows/severance/seasons/2/episodes/1"
+      },
+      {
+        "id": "correction",
+        "titleEn": "Your catalog correction request was updated.",
+        "title": "Katalog düzeltme talebinin durumu güncellendi.",
+        "time": "Dün",
+        "href": "/catalog-corrections"
+      },
+      {
+        "id": "rating",
+        "title": "@mertk The Bear bölümüne puan verdi.",
+        "titleEn": "@mertk rated an episode of The Bear.",
+        "time": "Dün",
+        "href": "/shows/the-bear/seasons/1/episodes/2"
+      },
+      {
+        "id": "message",
+        "title": "@eceizliyor yeni bir mesaj gönderdi.",
+        "titleEn": "@eceizliyor sent you a message.",
+        "time": "Dün",
+        "href": "/messages?member=ece"
+      },
+      {
+        "id": "list",
+        "title": "@mertk yeni bir dizi listesi oluşturdu.",
+        "titleEn": "@mertk created a show list.",
+        "time": "Dün",
+        "href": "/members/mert"
+      }
+    ]
+  },
+  "comments": {
+    "tr": {
+      "exampleComment": "İlk bölümden sonra dizinin atmosferi aklımda kaldı. Siz nasıl buldunuz?",
+      "exampleSpoiler": "Sezon finalindeki son sahneye kadar o karakterin kararını beklemiyordum.",
+      "episodeExampleComment": "Bu bölümün temposu hoşuma gitti. Siz nasıl buldunuz?",
+      "episodeExampleSpoiler": "Son sahnede o karakterin geri dönmesini beklemiyordum."
+    },
+    "en": {
+      "exampleComment": "The atmosphere stayed with me after the first episode. What did you think?",
+      "exampleSpoiler": "I didn’t see that character’s decision coming until the last scene of the finale.",
+      "episodeExampleComment": "I liked the pacing in this episode. What did you think?",
+      "episodeExampleSpoiler": "I didn’t expect that character to return in the final scene."
+    }
+  }
+}

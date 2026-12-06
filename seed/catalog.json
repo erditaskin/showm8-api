@@ -1,0 +1,440 @@
+[
+  {
+    "slug": "severance",
+    "title": "Severance",
+    "year": 2022,
+    "genre": "Bilim kurgu",
+    "rating": "8,7",
+    "poster": "https://image.tmdb.org/t/p/w500/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
+    "color": "#42676d",
+    "featuredSeason": 2,
+    "featuredEpisode": 1,
+    "metadata": {
+      "genre": "sci-fi",
+      "country": "us",
+      "status": "ongoing",
+      "collection": "popular",
+      "language": "en",
+      "synopsis": "Bir grup çalışan, iş anılarını kişisel hayatlarından ayıran bir prosedürün ardındaki gerçeği keşfetmeye başlar.",
+      "synopsisEn": "A group of employees discovers the truth behind a procedure that separates their work memories from their personal lives."
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Good News About Hell"
+          },
+          {
+            "number": 2,
+            "title": "Half Loop"
+          },
+          {
+            "number": 3,
+            "title": "In Perpetuity"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Hello, Ms. Cobel"
+          },
+          {
+            "number": 2,
+            "title": "Goodbye, Mrs. Selvig"
+          },
+          {
+            "number": 3,
+            "title": "Who Is Alive?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "the-last-of-us",
+    "title": "The Last of Us",
+    "year": 2023,
+    "genre": "Drama",
+    "rating": "8,6",
+    "poster": "https://image.tmdb.org/t/p/w500/uDgy6hyPd82kOHh6I95FLtLnj6p.jpg",
+    "color": "#5b4c38",
+    "featuredSeason": 2,
+    "featuredEpisode": 1,
+    "metadata": {
+      "genre": "drama",
+      "country": "us",
+      "status": "ongoing",
+      "collection": "popular",
+      "language": "en",
+      "synopsis": "Bir salgının ardından Joel, Ellie’yi Amerika boyunca güvenli bir yere götürmekle görevlendirilir.",
+      "synopsisEn": "After a pandemic, Joel is tasked with taking Ellie across the United States to safety."
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "When You're Lost in the Darkness"
+          },
+          {
+            "number": 2,
+            "title": "Infected"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Future Days"
+          },
+          {
+            "number": 2,
+            "title": "Through the Valley"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "better-call-saul",
+    "title": "Better Call Saul",
+    "year": 2015,
+    "genre": "Suç",
+    "rating": "9,0",
+    "poster": "https://image.tmdb.org/t/p/w500/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg",
+    "color": "#977330",
+    "featuredSeason": 6,
+    "featuredEpisode": 1,
+    "metadata": {
+      "genre": "crime",
+      "country": "us",
+      "status": "ended",
+      "collection": "popular",
+      "language": "en",
+      "synopsis": "Avukat Jimmy McGill, kariyerini kurmaya çalışırken Saul Goodman’a dönüşür.",
+      "synopsisEn": "Lawyer Jimmy McGill transforms into Saul Goodman as he tries to build his career."
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Uno"
+          },
+          {
+            "number": 2,
+            "title": "Mijo"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Wine and Roses"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "the-bear",
+    "title": "The Bear",
+    "year": 2022,
+    "genre": "Drama",
+    "rating": "8,5",
+    "poster": "https://image.tmdb.org/t/p/w500/sHFlbKS3WLqMnp9t2ghADIJFnuQ.jpg",
+    "color": "#3c526f",
+    "featuredSeason": 1,
+    "featuredEpisode": 1,
+    "metadata": {
+      "genre": "drama",
+      "country": "us",
+      "status": "ongoing",
+      "collection": "popular",
+      "language": "en",
+      "synopsis": "Genç bir şef, ailesinin Chicago’daki sandviç dükkânını devralır.",
+      "synopsisEn": "A young chef takes over his family’s sandwich shop in Chicago."
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "System"
+          },
+          {
+            "number": 2,
+            "title": "Hands"
+          },
+          {
+            "number": 3,
+            "title": "Brigade"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Beef"
+          },
+          {
+            "number": 2,
+            "title": "Pasta"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "dark",
+    "title": "Dark",
+    "year": 2017,
+    "genre": "Gizem",
+    "rating": "8,7",
+    "poster": "https://image.tmdb.org/t/p/w500/apbrbWs8M9lyOpJYU5WXrpFbk1Z.jpg",
+    "color": "#403b33",
+    "featuredSeason": 1,
+    "featuredEpisode": 1,
+    "metadata": {
+      "genre": "mystery",
+      "country": "de",
+      "status": "ended",
+      "collection": "popular",
+      "language": "de",
+      "synopsis": "Küçük bir kasabada bir çocuğun kaybolması, dört ailenin hayatını birbirine bağlayan sırları ortaya çıkarır.",
+      "synopsisEn": "The disappearance of a child in a small town exposes secrets linking four families."
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Secrets"
+          },
+          {
+            "number": 2,
+            "title": "Lies"
+          },
+          {
+            "number": 3,
+            "title": "Past and Present"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Beginnings and Endings"
+          },
+          {
+            "number": 2,
+            "title": "Dark Matter"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "adolescence",
+    "title": "Adolescence",
+    "year": 2025,
+    "genre": "Suç",
+    "rating": "8,2",
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/558/1395109.jpg",
+    "color": "#47505b",
+    "featuredSeason": 1,
+    "featuredEpisode": 1,
+    "metadata": {
+      "genre": "crime",
+      "country": "gb",
+      "status": "ended",
+      "collection": "new",
+      "language": "en",
+      "synopsis": "Bir cinayet soruşturması, bir gencin ailesini ve çevresini sarsar.",
+      "synopsisEn": "A murder investigation shakes a boy’s family and the community around him."
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Episode 1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "shogun",
+    "title": "Shōgun",
+    "year": 2024,
+    "genre": "Tarih",
+    "rating": "8,6",
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/506/1265637.jpg",
+    "color": "#493b35",
+    "featuredSeason": 1,
+    "featuredEpisode": 1,
+    "metadata": {
+      "genre": "history",
+      "country": "us",
+      "status": "ongoing",
+      "collection": "new",
+      "language": "ja",
+      "synopsis": "Japonya’da iç savaşın eşiğinde bir yabancının gelişi, güç dengesini değiştirir.",
+      "synopsisEn": "On the brink of civil war in Japan, the arrival of a foreigner shifts the balance of power."
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Anjin"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "fallout",
+    "title": "Fallout",
+    "year": 2024,
+    "genre": "Bilim kurgu",
+    "rating": "8,4",
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/599/1499142.jpg",
+    "color": "#526441",
+    "featuredSeason": 1,
+    "featuredEpisode": 1,
+    "metadata": {
+      "genre": "sci-fi",
+      "country": "us",
+      "status": "ongoing",
+      "collection": "new",
+      "language": "en",
+      "synopsis": "Nükleer felaketin ardından bir sığınak sakini, yeryüzünde ailesini aramaya çıkar.",
+      "synopsisEn": "After a nuclear catastrophe, a vault dweller ventures to the surface to find her family."
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "The End"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "bir-baskadir",
+    "title": "Bir Başkadır",
+    "year": 2020,
+    "genre": "Drama",
+    "rating": "8,5",
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/282/707240.jpg",
+    "color": "#70453f",
+    "featuredSeason": 1,
+    "featuredEpisode": 1,
+    "metadata": {
+      "genre": "drama",
+      "country": "tr",
+      "status": "ended",
+      "collection": "popular",
+      "language": "tr",
+      "synopsis": "İstanbul’da farklı çevrelerden gelen insanların yolları bir terapi görüşmesiyle kesişir.",
+      "synopsisEn": "People from different walks of life in Istanbul cross paths through a therapy session."
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Bölüm 1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sahsiyet",
+    "title": "Şahsiyet",
+    "year": 2018,
+    "genre": "Suç",
+    "rating": "9,0",
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/486/1217294.jpg",
+    "color": "#493732",
+    "featuredSeason": 1,
+    "featuredEpisode": 1,
+    "metadata": {
+      "genre": "crime",
+      "country": "tr",
+      "status": "ended",
+      "collection": "popular",
+      "language": "tr",
+      "synopsis": "Emekli bir adliye memuru aldığı teşhisin ardından geçmişiyle hesaplaşmaya başlar.",
+      "synopsisEn": "A retired court clerk confronts his past after receiving a diagnosis."
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "1. Bölüm"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "masum",
+    "title": "Masum",
+    "year": 2017,
+    "genre": "Suç",
+    "rating": "8,3",
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/129/322789.jpg",
+    "color": "#313941",
+    "featuredSeason": 1,
+    "featuredEpisode": 1,
+    "metadata": {
+      "genre": "crime",
+      "country": "tr",
+      "status": "ended",
+      "collection": "popular",
+      "language": "tr",
+      "synopsis": "Emekli bir komiserin ailesi, eski bir soruşturmanın yeniden açılmasıyla yüzleşir.",
+      "synopsisEn": "A retired commissioner’s family faces the consequences of a reopened investigation."
+    },
+    "seasons": [
+      {
+        "number": 1,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "1. Bölüm"
+          }
+        ]
+      }
+    ]
+  }
+]

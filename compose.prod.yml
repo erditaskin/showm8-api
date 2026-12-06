@@ -1,0 +1,82 @@
+name: showm8-prod
+
+x-api: &api
+  image: ${SHOWM8_API_IMAGE:-showm8-api:prod}
+  build: .
+  environment:
+    DATABASE_URL: postgresql://showm8:${SHOWM8_DB_PASSWORD:?Set SHOWM8_DB_PASSWORD}@postgres/showm8_prod
+    PUBLIC_ORIGIN: https://${SHOWM8_WEB_HOST:-showm8.erdapi.com}
+    SHOWM8_TRUST_PROXY: "1"
+    SHOWM8_SMTP_URL: ${SHOWM8_SMTP_URL:-}
+    SHOWM8_MAIL_FROM: ${SHOWM8_MAIL_FROM:-}
+  networks: [data, app]
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: showm8_prod
+      POSTGRES_USER: showm8
+      POSTGRES_PASSWORD: ${SHOWM8_DB_PASSWORD:?Set SHOWM8_DB_PASSWORD}
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    networks: [data]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "showm8", "-d", "showm8_prod"]
+      interval: 5s
+      timeout: 4s
+      retries: 12
+
+  migrate:
+    <<: *api
+    networks: [data]
+    command: ["node", "dist/db/migrate.js"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  api:
+    <<: *api
+    env_file:
+      - path: /opt/showm8/secrets/r2.env
+        required: false
+    restart: unless-stopped
+    ports: ["127.0.0.1:3400:4000"]
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4000/ready').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 4s
+      retries: 12
+
+  web:
+    image: ${SHOWM8_WEB_IMAGE:-showm8-web:prod}
+    build: ../showm8-web
+    restart: unless-stopped
+    ports: ["127.0.0.1:3300:3000"]
+    environment:
+      HOST: 0.0.0.0
+      PORT: "3000"
+      SHOWM8_PUBLIC_ORIGIN: https://${SHOWM8_WEB_HOST:-showm8.erdapi.com}
+      SHOWM8_API_ORIGIN: http://api:4000
+      SHOWM8_INDEXING: ${SHOWM8_INDEXING:-0}
+    networks: [app]
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 4s
+      retries: 12
+
+networks:
+  app:
+  data:
+    internal: true
+
+volumes:
+  postgres:
