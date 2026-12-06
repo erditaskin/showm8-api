@@ -37,3 +37,14 @@ Save successful uploader output as a TSV and run `python3 catalog/import-stills.
 Use `compile-turkish-catalog.py media <snapshot-directory>` to build media work from the source snapshots. Cache publicly reusable TVmaze posters, portraits and numbered episode stills through `deploy/r2-cache-catalog-image.sh` on the VDS. Its output contains the object key, published WebP URL and downloaded source URL. Keep the fallback for series without a source poster. The existing show poster and reviewed source records take precedence over importer defaults.
 
 Run `python3 catalog/compile-turkish-catalog.py sql <snapshot-directory> <live-catalog.json> <live-credits.json> <media.tsv>` to build the PostgreSQL stream. The import preserves the pilot, reuses TVmaze IDs and explicit reviewed person aliases, and leaves previously edited records in place. It rejects source collisions, holds ambiguous title/year matches, and reports metadata and media coverage. A rollback run validates the stream before publishing. TVmaze's archive determines coverage. Empty provider cast and crew fields remain empty.
+
+### Reviewed prime-time refresh
+
+The 2026-12-07 list records 21 reviewed series by TVmaze ID, with director and
+writer credits sourced from their broadcasters. Fetch fresh snapshots for
+only those IDs in a dedicated directory and copy the reviewed TSV files there
+as `publisher-crew.tsv` and `publisher-episodes.tsv`. With a publisher crew file,
+the compiler limits both the media manifest and SQL to the IDs in that file.
+This permits an explicit refresh of an existing pilot series. The episode
+supplement fills gaps by season and episode number. Gönül Dağı's season boundary
+is confirmed by [TRT 1's season-six finale](https://www.trt1.com.tr/haber/diziler/gonul-dagi-6-haziran-cumartesi-aksami-sezon-finaliyle-izleyici-karsisina-cikacak-31530912).

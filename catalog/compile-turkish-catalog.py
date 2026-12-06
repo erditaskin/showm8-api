@@ -4,15 +4,23 @@ import json
 import re
 import sys
 import unicodedata
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 mode, cache_dir = sys.argv[1:3]
 root = Path(__file__).resolve().parent
 cache = Path(cache_dir)
 pilot = {show["id"] for show in json.loads((root / "turkish-pilot.review.json").read_text())["shows"]}
+publisher_file = cache / "publisher-crew.tsv"
+publisher_crew = {}
+if publisher_file.exists():
+    with publisher_file.open() as file:
+        publisher_crew = {int(show_id): (source, directors.split("|"), writers.split("|"))
+                          for show_id, source, directors, writers in csv.reader(file, delimiter="\t")}
 snapshots = [json.loads(file.read_text()) for file in sorted(cache.glob("show-*.json"))]
-snapshots = [show for show in snapshots if show["id"] not in pilot and show["language"] == "Turkish"
+snapshots = [show for show in snapshots if show["id"] in publisher_crew or show["id"] not in pilot]
+snapshots = [show for show in snapshots if (not publisher_crew or show["id"] in publisher_crew)
+             and show["language"] == "Turkish"
              and show["type"] in {"Scripted", "Animation"}]
 
 def folded(text):
@@ -76,6 +84,17 @@ existing_profiles = {
     entry["id"]: entry["profile"]
     for entries in current_credits.values() for entry in entries if entry.get("profile")
 }
+existing_crew = defaultdict(set)
+for entries in current_credits.values():
+    for entry in entries:
+        if entry["kind"] in {"director", "writer"}:
+            existing_crew[(folded(entry["name"]), entry["kind"])].add(entry["id"])
+# Keep the established pilot profile when a reviewed publisher credit also has
+# a Wikidata-derived profile from the wider catalog.
+reviewed_crew_ids = {
+    (93852, "director", "Hilal Saral"): "pilot-hilal-saral",
+    (95725, "writer", "Sema Ergenekon"): "pilot-sema-ergenekon",
+}
 used_slugs = {item["slug"] for item in catalog}
 by_title = {(folded(item["title"]), item["year"]): item for item in catalog}
 existing = {}
@@ -89,6 +108,13 @@ genre_labels = {
     "Romance": ("Romantik", "romance"), "Action": ("Aksiyon", "action"), "Fantasy": ("Fantastik", "fantasy"),
 }
 report = Counter()
+publisher_episodes = defaultdict(list)
+episodes_file = cache / "publisher-episodes.tsv"
+if episodes_file.exists():
+    with episodes_file.open() as file:
+        for sid, season, number, title, source in csv.reader(file, delimiter="\t"):
+            publisher_episodes[int(sid)].append({"season": int(season), "number": int(number),
+                                                "name": title, "source": source})
 wikidata_file = cache / "wikidata-crew.json"
 wikidata = json.loads(wikidata_file.read_text()) if wikidata_file.exists() else {}
 shows, credits, stills, still_sources = [], {}, {}, {}
@@ -104,6 +130,11 @@ for show in sorted(snapshots, key=lambda item: item["id"]):
             report["duplicate episode numbers excluded"] += 1
             continue
         episodes[key] = ep
+    for ep in publisher_episodes[sid]:
+        key = (ep["season"], ep["number"])
+        if key not in episodes:
+            episodes[key] = ep
+            report["publisher episodes"] += 1
     aired = [item["airdate"] for item in episodes.values() if item.get("airdate")]
     date = show.get("premiered") or min(aired, default="")
     if not re.match(r"^\d{4}-", date):
@@ -194,6 +225,30 @@ for show in sorted(snapshots, key=lambda item: item["id"]):
                 report["Wikidata crew credits"] += 1
     elif alternatives:
         report["Wikidata identity conflicts held"] += 1
+    if sid in publisher_crew:
+        publisher, directors, writers = publisher_crew[sid]
+        for kind, names in (("director", directors), ("writer", writers)):
+            for label in filter(None, names):
+                matches = {entry["id"] for entry in role_rows.values()
+                           if entry["kind"] == kind and folded(entry["name"]) == folded(label)}
+                if not matches:
+                    matches = {entry["id"] for entry in current_credits.get(name, [])
+                               if entry["kind"] == kind and folded(entry["name"]) == folded(label)}
+                if not matches:
+                    matches = existing_crew[(folded(label), kind)]
+                reviewed_id = reviewed_crew_ids.get((sid, kind, label))
+                if reviewed_id in matches:
+                    matches = {reviewed_id}
+                if len(matches) > 1:
+                    report["ambiguous publisher credits held"] += 1
+                    print(f"Ambiguous publisher credit: {name}, {kind}, {label}", file=sys.stderr)
+                    continue
+                ident = next(iter(matches), f"publisher-{slug(label)}")
+                role = role_rows.setdefault((ident, kind, ""), {"id": ident, "kind": kind, "name": label})
+                role["source"] = publisher
+                if ident in existing_profiles:
+                    role.setdefault("profile", existing_profiles[ident])
+                report["publisher crew credits"] += 1
     roles = list(role_rows.values())
     credits[name] = roles
     report["credits"] += len(roles)
@@ -201,7 +256,7 @@ for show in sorted(snapshots, key=lambda item: item["id"]):
         if not any(role["kind"] == kind for role in roles):
             report[f"shows without {kind} credits"] += 1
     for (season, number), ep in episodes.items():
-        asset = media.get(f"catalog/shows/{sid}/episodes/{ep['id']}")
+        asset = media.get(f"catalog/shows/{sid}/episodes/{ep.get('id')}")
         if asset:
             stills.setdefault(name, {})[f"{season}:{number}"] = asset[0]
             still_sources[f"{name}:{season}:{number}"] = {"episodeId": ep["id"], "sourceUrl": asset[1]}
