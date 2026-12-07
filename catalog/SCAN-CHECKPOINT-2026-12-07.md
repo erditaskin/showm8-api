@@ -24,3 +24,14 @@ Karma’nın ilk sezonunun 7. bölümü “Noel Babba” canlı API ve web’de 
 | Dijital adaylar | 23 aday için halka açık ilk bölüm doğrulanamadı. Yayıncı katalogları güncellendikçe aday bağlantılarını yeniden kontrol et. [Aday listesi](reviewed-history/digital-coverage-2026-12-07.tsv) |
 
 1970 tarihli Kaçaklar adayını yerli dizi olarak eklemeden önce yabancı The Fugitive ile aynı yapım olup olmadığını teyit et. Geriye dönük kaynaklarda TV filmiyle dizi ayrımını yayın akışından doğrula. Sönmüş Ocak için 1982 tarihli tek bölümlük TV filmi kaydı bulundu. [Sönmüş Ocak yayın kaydı](https://www.gastearsivi.com/gazete/tvde7gun/1984-07-02/6)
+
+## Sonraki aktarım
+
+`9f17bce`, `a59a2a1` ve `ad08fab` canlıya uygulandı ve API ile web üzerinden doğrulandı. Bu üç aktarımda on Türkçe yapım, sekiz sezon, 53 bölüm ve 67 oyuncu veya ekip bağlantısı eklendi.
+
+- Numaralı kayıtlar kısmi. Ana 30, Tatlı Çarşamba 12, Dünya Hali 4, Zaman Mekân Makinesi 3, Sakinler Apartmanı 2, İnsanlık Hali 1, İş İştir 1 bölümle yayımlandı.
+- Hanife Hala, Mahmut Mangal ve Mini Mini Büyükler için yayın ve künye kanıtı bulundu. Özgün bölüm numaraları belirsiz olduğu için sezon veya bölüm kaydı açılmadı. Mini Mini Büyükler için 1992, doğrulanan Kanal 6 döneminin yılıdır.
+- Hayatın Romanı için üretim bilgisi var. İlk yayını teyit edecek kayıt aranıyor. Dijital adaylar için bölüm yayını doğrulanmadan aktarım yapılmadı.
+- Yeni yapımlarda geçici poster kullanılıyor.
+
+Canlı Türkçe katalogda 1.332 yapım, 1.970 sezon, 43.873 bölüm, 5.325 benzersiz kişi ve 13.194 yapım-kişi bağlantısı var. Kişiler arasında 4.520 oyuncu, 356 yönetmen ve 602 senarist bulunuyor. Roller örtüşebiliyor. Cloudflare R2 üzerinden 863 özgün poster, 2.087 kişi fotoğrafı ve 8.693 bölüm karesi sunuluyor.
