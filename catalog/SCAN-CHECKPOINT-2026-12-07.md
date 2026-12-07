@@ -63,3 +63,9 @@ Sakinler Apartmanı'nın ilk bölümünün adı “Mahmut Sakin İş Başında�
 - Hayatım Roman: SETEM'in yönetmen künyesi 1978 tarihini veriyor. Senarist söyleşisi yapımı ve beş bölümü doğruluyor. 1985 gazete haberinin arşiv aktarımı beş bölümün televizyonda yayımlandığını belirtiyor. Tam ilk yayın günü açık. İş İştir'in yedi bölümlük yayını da aynı haberde doğrulanıyor. [SETEM](https://setem.org.tr/uyeler/naci-celik-berksoy/) · [Senarist söyleşisi](https://www.tersninja.com/bir-senarist-ve-turk-sinemasi-2-ahmet-soner-bolum-2/) · [1985 haber kaydı](https://www.neokuyorum.org/arsiv-odasi-tanpinarin-saatleri-ayarlama-enstitusu-tv-dizisi-oluyor/)
 - Dijital tarama: Onbeşliler ve Alıkara canlıda mevcut. Yeniden bakılan Disney+, tabii, Netflix ve GAİN adayları için eklenebilir yeni ilk yayın kaydı bulunmadı.
 - Medya: Ana (1991) için üçüncü taraf afiş adayı bulundu. Yeniden dağıtım izni doğrulanmadığı için geçici poster korundu. Bu aktarımda R2'ye görsel yüklenmedi.
+
+## İnsanlık Hali bölüm sırası
+
+[211 numaralı aktarım](reviewed-history/trt-archive-review-2026-12-07-211.sql) İnsanlık Hali'ne 100 bölüm ve altı künye bağlantısı ekledi. Cumhuriyet'in art arda iki haftalık yayın akışında 100. ve 101. bölümler açıkça numaralandırılmış. TRT'nin toplam yayın sırası mevcut katalog grubunda korundu. Özgün sezon sınırları ve son bölümün numarası açık. [100. bölüm](https://egazete.cumhuriyet.com.tr/en/catalog/192/1994/06/15/17) · [101. bölüm](https://egazetetest.cumhuriyet.com.tr/katalog/192/1994/6/22/17)
+
+Canlı API 1–101 bölüm dizisini ve altı yeni künye bağlantısını döndürdü. Yapım sayfası HTTP 200 verdi, tekrar çalıştırmada veri değişmedi.
