@@ -1,75 +1,75 @@
-status	candidate_url	catalog_slug
-matched	https://1001dizi.net/dizi-1973-biltmore-oteli-cinayeti	1973-biltmore-oteli-cinayeti
-review	https://1001dizi.net/dizi-4n1k	-
-review	https://1001dizi.net/dizi-500t	-
-review	https://1001dizi.net/dizi-akif	-
-season-of	https://1001dizi.net/dizi-alef-mal-i-hulya	alef
-review	https://1001dizi.net/dizi-altay	-
-review	https://1001dizi.net/dizi-ansizin	-
-matched	https://1001dizi.net/dizi-antrenor	antrenor
-matched	https://1001dizi.net/dizi-aslinda-ozgursun	aslinda-ozgursun
-matched	https://1001dizi.net/dizi-askimiz-yeter	askimiz-yeter
-review	https://1001dizi.net/dizi-ataturk	-
-review	https://1001dizi.net/dizi-ayna	-
-matched	https://1001dizi.net/dizi-ayrilik-da-sevdaya-dahil	ayrilik-sevdaya-dahil
-matched	https://1001dizi.net/dizi-ayse	ayse-2026
-matched	https://1001dizi.net/dizi-bas-basa	bas-basa
-review	https://1001dizi.net/dizi-baskan-ev-hapsi	-
-review	https://1001dizi.net/dizi-beklenen-mehdi	-
-matched	https://1001dizi.net/dizi-benim-adim-aylamaz	benim-adim-aylamaz
-review	https://1001dizi.net/dizi-bi-dinle	-
-review	https://1001dizi.net/dizi-binbir-gece-masallari	-
-review	https://1001dizi.net/dizi-castle-walls	-
-matched	https://1001dizi.net/dizi-cihangir-cumhuriyeti	cihangir-cumhuriyeti
-matched	https://1001dizi.net/dizi-dayton	dayton
-review	https://1001dizi.net/dizi-duses	-
-review	https://1001dizi.net/dizi-el-turco	-
-review	https://1001dizi.net/dizi-eve-giden-yol	-
-review	https://1001dizi.net/dizi-eylul-yeni-biri	-
-matched	https://1001dizi.net/dizi-eyvah-ramazan-bey	eyvah-ramazan-bey
-review	https://1001dizi.net/dizi-girift	-
-review	https://1001dizi.net/dizi-gorbi	-
-review	https://1001dizi.net/dizi-gustav-maierin-tuhaf-hikayesi	-
-matched	https://1001dizi.net/dizi-hakan-muhafiz	the-protector
-matched	https://1001dizi.net/dizi-harman-yeri	harman-yeri
-review	https://1001dizi.net/dizi-hatiran-yeter	-
-review	https://1001dizi.net/dizi-ilk-gokturk	-
-matched	https://1001dizi.net/dizi-imam-gazali	imam-gazali-huccetul-islam
-review	https://1001dizi.net/dizi-insanlar	-
-review	https://1001dizi.net/dizi-istanbul-hatirasi	-
-review	https://1001dizi.net/dizi-kapi	-
-review	https://1001dizi.net/dizi-kardesler-mahlukat	-
-review	https://1001dizi.net/dizi-karma	-
-review	https://1001dizi.net/dizi-kayip-zaman	-
-review	https://1001dizi.net/dizi-kivanc-tatlitug-necdet-elmas	-
-review	https://1001dizi.net/dizi-kizilelma	-
-review	https://1001dizi.net/dizi-konteynir-brothers-hurdalik	-
-matched	https://1001dizi.net/dizi-koyu-beyaz	koyu-beyaz
-matched	https://1001dizi.net/dizi-leyla-hali	leyla-hali
-review	https://1001dizi.net/dizi-maestro	-
-matched	https://1001dizi.net/dizi-mahsusa-trablusgarb	teskilat-i-mahsusa-trablus
-matched	https://1001dizi.net/dizi-marnali	marnali
-review	https://1001dizi.net/dizi-mevlana	-
-matched	https://1001dizi.net/dizi-mira	mira-her-sey-yolundaymis-gibi
-matched	https://1001dizi.net/dizi-modern-dogu-masallari	modern-dogu-masallari
-review	https://1001dizi.net/dizi-nizamulmulk	-
-review	https://1001dizi.net/dizi-nkbi	-
-review	https://1001dizi.net/dizi-operasyon-alesta	-
-matched	https://1001dizi.net/dizi-organizasyon-bizim-isimiz	organizasyon-bizim-isimiz
-matched	https://1001dizi.net/dizi-ozelden-yuruyenler	ozelden-yuruyenler
-review	https://1001dizi.net/dizi-palas-pandiras	-
-review	https://1001dizi.net/dizi-pera	-
-matched	https://1001dizi.net/dizi-platonik	platonik-mavi-dolunay-otel
-review	https://1001dizi.net/dizi-rise-of-empires-ottoman	-
-review	https://1001dizi.net/dizi-ruzgarli-pazar	-
-matched	https://1001dizi.net/dizi-serhat	serhat
-matched	https://1001dizi.net/dizi-sumud	sumud
-matched	https://1001dizi.net/dizi-sanzelize-dugun-salonu	sanzelize-dugun-salonu
-matched	https://1001dizi.net/dizi-temiz-para	temiz-para
-review	https://1001dizi.net/dizi-turk-dedektif	-
-matched	https://1001dizi.net/dizi-universdeli	universdeli
-review	https://1001dizi.net/dizi-yanki	-
-matched	https://1001dizi.net/dizi-yardimci-oyuncu	yardimci-oyuncu
-review	https://1001dizi.net/dizi-yeni-nesil-aile	-
-review	https://1001dizi.net/dizi-yoktan-secmeli	-
-review	https://1001dizi.net/dizi-zihnime-bir-bilet	-
+status	candidate_url	catalog_slug	verification_url	review_note
+matched	https://1001dizi.net/dizi-1973-biltmore-oteli-cinayeti	1973-biltmore-oteli-cinayeti	-	-
+season-of	https://1001dizi.net/dizi-4n1k	4n1k-ilk-ask	https://www.tvmaze.com/shows/37117/4n1k-ilk-ask/episodes	Season 2 already contains all 13 FOXplay episodes.
+imported	https://1001dizi.net/dizi-500t	500t-kayip-otobus	https://intermedya.tv/tr/dagitim/500t-kayip-otobus-nerede/	-
+imported	https://1001dizi.net/dizi-akif	akif	https://www.tabii.com/tr/detail/154428/akif	-
+season-of	https://1001dizi.net/dizi-alef-mal-i-hulya	alef	-	-
+premiere-unverified	https://1001dizi.net/dizi-altay	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+premiere-unverified	https://1001dizi.net/dizi-ansizin	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+matched	https://1001dizi.net/dizi-antrenor	antrenor	-	-
+matched	https://1001dizi.net/dizi-aslinda-ozgursun	aslinda-ozgursun	-	-
+matched	https://1001dizi.net/dizi-askimiz-yeter	askimiz-yeter	-	-
+updated	https://1001dizi.net/dizi-ataturk	mustafa-kemal-ataturk	https://www.primevideo.com/-/tr/detail/0JL9YIKUDC0U60WE8HH3Q4BUTY	Existing production identity retained. Prime Video edition fills episodes 2–6.
+premiere-unverified	https://1001dizi.net/dizi-ayna	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+matched	https://1001dizi.net/dizi-ayrilik-da-sevdaya-dahil	ayrilik-sevdaya-dahil	-	-
+matched	https://1001dizi.net/dizi-ayse	ayse-2026	-	-
+matched	https://1001dizi.net/dizi-bas-basa	bas-basa	-	-
+premiere-unverified	https://1001dizi.net/dizi-baskan-ev-hapsi	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+premiere-unverified	https://1001dizi.net/dizi-beklenen-mehdi	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+matched	https://1001dizi.net/dizi-benim-adim-aylamaz	benim-adim-aylamaz	-	-
+premiere-unverified	https://1001dizi.net/dizi-bi-dinle	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+premiere-unverified	https://1001dizi.net/dizi-binbir-gece-masallari	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+imported	https://1001dizi.net/dizi-castle-walls	surlar	https://www.primevideo.com/detail/0OKGPBFLS3EBD67XGHHYC74XPJ	-
+matched	https://1001dizi.net/dizi-cihangir-cumhuriyeti	cihangir-cumhuriyeti	-	-
+matched	https://1001dizi.net/dizi-dayton	dayton	-	-
+imported	https://1001dizi.net/dizi-duses	duses	https://dizitakvimi.com.tr/duses	-
+original-audio-en	https://1001dizi.net/dizi-el-turco	-	https://www.movistarplus.es/comunicacion/wp-content/uploads/2025/04/RESUMEN-DE-MEDIOS-11-4-2025.pdf#page=318	Turkish production filmed in English.
+premiere-unverified	https://1001dizi.net/dizi-eve-giden-yol	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+premiere-unverified	https://1001dizi.net/dizi-eylul-yeni-biri	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+matched	https://1001dizi.net/dizi-eyvah-ramazan-bey	eyvah-ramazan-bey	-	-
+imported	https://1001dizi.net/dizi-girift	girift	https://www.kanald.com.tr/magazin-d-pazar/ozel-klipler/girift-oyuncularinin-izleyiciyle-bulusma-heyecani	-
+imported	https://1001dizi.net/dizi-gorbi	gorbi	https://www.gazeteduvar.com.tr/hayat/2019/08/26/foxplayden-yeni-dizi-gorbi	-
+premiere-unverified	https://1001dizi.net/dizi-gustav-maierin-tuhaf-hikayesi	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+matched	https://1001dizi.net/dizi-hakan-muhafiz	the-protector	-	-
+matched	https://1001dizi.net/dizi-harman-yeri	harman-yeri	-	-
+imported	https://1001dizi.net/dizi-hatiran-yeter	hatiran-yeter	https://www.youtube.com/watch?v=gTc_8NdV54E	-
+partial	https://1001dizi.net/dizi-ilk-gokturk	ilk-gokturk	https://dizitakvimi.com.tr/ilk-gokturk	Two episodes dated through 7 December imported. Episode 3 is dated 14 December in the episode calendar.
+matched	https://1001dizi.net/dizi-imam-gazali	imam-gazali-huccetul-islam	-	-
+premiere-unverified	https://1001dizi.net/dizi-insanlar	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+premiere-unverified	https://1001dizi.net/dizi-istanbul-hatirasi	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+imported	https://1001dizi.net/dizi-kapi	kapi	https://www.tabii.com/tr/detail/155919/kapi	-
+premiere-unverified	https://1001dizi.net/dizi-kardesler-mahlukat	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+partial	https://1001dizi.net/dizi-karma	karma	https://www.exxen.com/tr/liste-detay/diziler/1322509	Six episodes in season 1 and eight in season 2 imported. A seventh season 1 listing is disputed and needs the Exxen episode list.
+premiere-unverified	https://1001dizi.net/dizi-kayip-zaman	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+premiere-unverified	https://1001dizi.net/dizi-kivanc-tatlitug-necdet-elmas	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+matched	https://1001dizi.net/dizi-kizilelma	kizilelma-bir-fetih-oykusu	https://www.tabii.com/tr/detail/156178/kizil-elma-bir-fetih-oykusu	All 8 episodes already present.
+imported	https://1001dizi.net/dizi-konteynir-brothers-hurdalik	konteynir-brothers-hurdalik	https://www.kanald.com.tr/konteynir/bolumler/konteynir-26-bolum	-
+matched	https://1001dizi.net/dizi-koyu-beyaz	koyu-beyaz	-	-
+matched	https://1001dizi.net/dizi-leyla-hali	leyla-hali	-	-
+premiere-unverified	https://1001dizi.net/dizi-maestro	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+matched	https://1001dizi.net/dizi-mahsusa-trablusgarb	teskilat-i-mahsusa-trablus	-	-
+matched	https://1001dizi.net/dizi-marnali	marnali	-	-
+matched	https://1001dizi.net/dizi-mevlana	mevlana-celaleddin-i-rumi	https://www.tabii.com/tr/watch/154554?trackId=239619	All 30 episodes across three seasons already present.
+matched	https://1001dizi.net/dizi-mira	mira-her-sey-yolundaymis-gibi	-	-
+matched	https://1001dizi.net/dizi-modern-dogu-masallari	modern-dogu-masallari	-	-
+premiere-unverified	https://1001dizi.net/dizi-nizamulmulk	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+imported	https://1001dizi.net/dizi-nkbi	nkbi	https://www.snobmagazin.com/nkbi-rekor-izlenme-ile-sezon-finali-yapti	-
+premiere-unverified	https://1001dizi.net/dizi-operasyon-alesta	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+matched	https://1001dizi.net/dizi-organizasyon-bizim-isimiz	organizasyon-bizim-isimiz	-	-
+matched	https://1001dizi.net/dizi-ozelden-yuruyenler	ozelden-yuruyenler	-	-
+premiere-unverified	https://1001dizi.net/dizi-palas-pandiras	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+premiere-unverified	https://1001dizi.net/dizi-pera	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+matched	https://1001dizi.net/dizi-platonik	platonik-mavi-dolunay-otel	-	-
+original-audio-en	https://1001dizi.net/dizi-rise-of-empires-ottoman	-	https://sevenonestudios.com/press-release-netflix-sets-premiere-date-for-rise-of-empires-ottoman-produced-by-karga-seven-pictures-in-association-with-stxtv/	Producer identifies the original production language as English.
+premiere-unverified	https://1001dizi.net/dizi-ruzgarli-pazar	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+matched	https://1001dizi.net/dizi-serhat	serhat	-	-
+matched	https://1001dizi.net/dizi-sumud	sumud	-	-
+matched	https://1001dizi.net/dizi-sanzelize-dugun-salonu	sanzelize-dugun-salonu	-	-
+matched	https://1001dizi.net/dizi-temiz-para	temiz-para	-	-
+matched	https://1001dizi.net/dizi-turk-dedektif	the-turkish-detective	https://www.tvmaze.com/shows/61618/the-turkish-detective	All 8 episodes already present under the original title.
+matched	https://1001dizi.net/dizi-universdeli	universdeli	-	-
+matched	https://1001dizi.net/dizi-yanki	yanki-gorunmez-el	https://www.movielabapp.com/dizi/285397-yanki-gorunmez-el	Existing first season has 10 episodes. The 13-episode sequel is also listed under yanki-ikinci-perde.
+matched	https://1001dizi.net/dizi-yardimci-oyuncu	yardimci-oyuncu	-	-
+imported	https://1001dizi.net/dizi-yeni-nesil-aile	yeni-nesil-aile	https://bitecontents.com/dikey-dizi-neden-buyuyor/	-
+premiere-unverified	https://1001dizi.net/dizi-yoktan-secmeli	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
+premiere-unverified	https://1001dizi.net/dizi-zihnime-bir-bilet	-	https://1001dizi.net/baslayacak-diziler	Listed as upcoming. No published episode or confirmed premiere found in this review.
