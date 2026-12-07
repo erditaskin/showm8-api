@@ -45,3 +45,11 @@ Canlı Türkçe katalogda 1.332 yapım, 1.970 sezon, 43.873 bölüm, 5.325 benze
 - Üç numarasız ve yedi kısmi tarihi yapımın bölüm kapsamı açık. Hayatın Romanı ve dijital adaylar için yayın kanıtı, on tarihi yapım için özgün poster gerekiyor.
 
 Aktarım sonrası canlı Türkçe katalog toplamı 1.332 yapım, 1.970 sezon, 43.873 bölüm, 5.328 benzersiz kişi ve 13.201 yapım-kişi bağlantısı. Rol bazında 4.524 oyuncu, 356 yönetmen ve 602 senarist bulunuyor. Roller örtüşebilir.
+
+## İlk bölüm ve kadro doğrulaması
+
+[209 numaralı aktarım](reviewed-history/trt-archive-review-2026-12-07-209.sql) Hanife Hala'nın ilk sezonunu ve Milliyet'in 17 Eylül 1974 akışında açıkça birinci bölüm olarak geçen “Dursun’un Rüyası”nı ekledi. “Eski Paralar” ve “A.B.C.” yayın rehberlerinde adlandırılıyor, özgün numaraları belirsiz. 12. bölümün yayından kaldırıldığı dönemin haberlerinde doğrulanıyor. [İlk bölüm](https://www.gastearsivi.com/gazete/milliyet2/1974-09-17/8) · [A.B.C.](https://www.gastearsivi.com/gazete/hey/1975-02-19/63) · [Yayından kaldırılan bölüm](https://www.gastearsivi.com/gazete/tvde7gun/1976-02-02/9)
+
+Sakinler Apartmanı'nın ilk bölümünün adı “Mahmut Sakin İş Başında” olarak düzeltildi. Füsun Demirer ve Osman Gidişoğlu karakterleriyle eklendi. “Elele” final olarak belgeleniyor. Çekim duyurusundaki altı bölüm ile yayında gösterilen toplamı eşitlemek için yeterli kayıt bulunmadığından finalin numarası açık kalıyor. [İlk bölüm](https://www.gastearsivi.com/gazete/milliyet2/1977-06-25/12) · [Final](https://www.gastearsivi.com/gazete/tvde7gun/1977-07-25/25)
+
+İki ilk bölüm canlı API'de doğrulandı, iki yapım sayfası HTTP 200 döndü. Tekrar çalıştırmada hiçbir kayıt değişmedi.
