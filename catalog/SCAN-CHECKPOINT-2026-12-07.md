@@ -1,0 +1,26 @@
+# Türkçe dizi taraması · 7 Aralık 2026
+
+Bu oturumun süre sınırı 09:14:35 TRT. Katalog taraması devam ettirilecek. Son canlı API ölçümünde 1974–2026 aralığında 1.322 Türkçe katalog kaydı bulunuyordu.
+
+## Son doğrulanan aktarım
+
+- Son veri commit’i `266902b`, `origin/main` üzerinde. [SQL kaydı](reviewed-history/trt-archive-review-2026-12-07-204.sql)
+- Sekiz Sütuna Manşet’in altı bölümü canlı API’de ve dizi sayfası canlı web’de doğrulandı. Açılış ve final bağlantıları TRT Nostalji’den alındı. Önceki kaynak yapımcı arşivi olarak korundu. [Canlı sayfa](https://showm8.erdapi.com/tr/shows/sekiz-sutuna-manset) · [TRT final yayını](https://www.youtube.com/watch?v=GH2_MA_aTwQ)
+- Bir önceki veri commit’i `54b4f83`, Sultanhisar Destanı’na altı oyuncu ve senarist ekledi. Son TRT partilerinde Bağdat Hatun, Laf Aramızda, Sizin Dershane, Ramazan Sokağı, Trafik Cezası, Bizim Sınıf (1978), Giyim Kuşam Dünyası, Annem Annem, Cennetlik Kaynana, Balaban Ağa ve Kırkından Sonra canlıda doğrulandı. Bu yeni dizilerde geçici posterler var.
+
+Karma’nın ilk sezonunun 7. bölümü “Noel Babba” canlı API ve web’de yeniden doğrulandı. Mevcut sezon sayıları sırasıyla 7 ve 8 bölüm. [Exxen bölüm kaydı](https://www.exxen.com/tr/izle/karma-sezon-1-7-bolum-noel-babba-26-12-25/1310830) · [Canlı sayfa](https://showm8.erdapi.com/tr/shows/karma)
+
+## Yeniden başlama noktası
+
+| Aday | Elde olan kanıt ve açık kontrol |
+| --- | --- |
+| Tatlı Çarşamba | İlk yayın 23 Ocak 1980. İlk sezon için 11 bölüm bilgisi var. İkinci sezon 8 Ekim 1980’de başladı, 28 Ocak 1981 yayın akışında görünüyor. Son sezonun toplamını ve 1983 yayın kaydının niteliğini doğrula. [İlk yayın](https://www.gastearsivi.com/gazete/milliyet2/1980-01-23/8) · [İkinci sezon](https://www.gastearsivi.com/gazete/tele_magazin/1980-09-29/4) · [1983 yayın rehberi](https://www.gastearsivi.com/gazete/tvde7gun/1983-10-20/32) |
+| Zaman Mekân Makinesi | 1980 yazında Gecemiz içinde üç bölümlük ilk yayın, 26 Kasım 1980’de bağımsız yayın başlangıcı, Haziran 1981’e kadar yeni konulu yayın kayıtları var. İlk kuşakla bağımsız yayın arasındaki tekrarları ve bölüm numaralarını doğrula. [Yaz yayını](https://www.gastearsivi.com/gazete/milliyet2/1980-07-12/8) · [Bağımsız yayın](https://egazete.cumhuriyet.com.tr/en/catalog/192/1980/11/26/4) · [Haziran kaydı](https://www.gastearsivi.com/gazete/tvde7gun/1981-06-15/29) |
+| İş İştir | Yedi bölüm üretim kaydı, Ağustos 1980 yayın akışı ve oyuncu/ekip bilgisi var. Yayın akışından hangi bölümlerin ekrana geldiğini doğrula. [TRT yayın akışı](https://egazete.cumhuriyet.com.tr/katalog/192/1980/8/20/7) · [Yönetmen söyleşisi](https://sinematek.tv/wp-content/uploads/2015/01/Gelisim_Sinema_05.pdf#page=20) |
+| Mahmut Mangal | 10 Mayıs 1980 kaynakları ve sonraki anlatılar yayın tarihi konusunda çelişiyor. Üç ve dört bölüm sayıları da geçiyor. İlk yayın ve final kaydını bul. [Dönemin haberi](https://egazete.cumhuriyet.com.tr/en/catalog/192/1980/5/10/6) |
+| Hanife Hala | Vasfi Uçkan’ın yazdığı Eski Paralar bölümü 15 Ekim 1974 akışında var. Başlangıcı ve Köyden kuşağındaki bölüm toplamını çıkar. [Yayın akışı](https://egazete.cumhuriyet.com.tr/en/catalog/192/1974/10/15/6) |
+| Sakinler Apartmanı ve Hayatın Romanı | Yönetmen/yazar ve dönem kayıtlarını yayın akışıyla birleştir. Hayatın Romanı için yönetmen söyleşisi beş bölümden söz ediyor. [Sakinler Apartmanı](https://egazete.cumhuriyet.com.tr/en/catalog/192/1977/7/4/10) · [Hayatın Romanı](https://sinematek.tv/wp-content/uploads/2015/01/Gelisim_Sinema_05.pdf#page=20) |
+| Dünya Hali, İnsanlık Hali, Mini Mini Büyükler ve Ana | Erken özel kanal yayınlarında sezon ve bölüm sınırları açık. Dünya Hali’nin 14 Temmuz 1991 başlangıcı, yönetmen Zeki Alasya, yazar Sulhi Dölek ve ilk bölüm Nikâh Fotoğrafı doğrulandı. 1992 numaralı yayını aynı yapımla eşleştir. [Yayın rehberi](https://www.gastearsivi.com/gazete/tvde7gun/1991-07-14/16) |
+| Dijital adaylar | 23 aday için halka açık ilk bölüm doğrulanamadı. Yayıncı katalogları güncellendikçe aday bağlantılarını yeniden kontrol et. [Aday listesi](reviewed-history/digital-coverage-2026-12-07.tsv) |
+
+1970 tarihli Kaçaklar adayını yerli dizi olarak eklemeden önce yabancı The Fugitive ile aynı yapım olup olmadığını teyit et. Geriye dönük kaynaklarda TV filmiyle dizi ayrımını yayın akışından doğrula. Sönmüş Ocak için 1982 tarihli tek bölümlük TV filmi kaydı bulundu. [Sönmüş Ocak yayın kaydı](https://www.gastearsivi.com/gazete/tvde7gun/1984-07-02/6)
