@@ -28,9 +28,14 @@ $$;
 
 INSERT INTO shows (slug, title, year, genre, rating, poster, color, featured_season, featured_episode, metadata)
 SELECT slug, title, year, genre, '—', 'https://s8-media.erdapi.com/catalog/placeholders/show.webp',
-       '#292d3d', 1, 1, jsonb_build_object('country', 'tr', 'language', 'tr', 'platform', platform, 'status', CASE WHEN slug = 'rafiklar' THEN 'ongoing' END,
-         'genre', genre_id, 'sourceUrl', source, 'episodeSourceUrl', episode_source)
+       '#292d3d', 1, 1, jsonb_strip_nulls(jsonb_build_object('country', 'tr', 'language', 'tr', 'platform', platform,
+         'status', CASE WHEN slug = 'rafiklar' THEN 'ongoing' END, 'genre', genre_id, 'sourceUrl', source,
+         'episodeSourceUrl', episode_source))
 FROM reviewed_series ON CONFLICT (slug) DO NOTHING;
+
+UPDATE shows s SET metadata = s.metadata - 'status'
+FROM reviewed_series p
+WHERE s.slug = p.slug AND s.metadata->>'sourceUrl' = p.source AND s.metadata->'status' = 'null'::jsonb;
 
 INSERT INTO seasons (show_slug, number)
 SELECT slug, season FROM reviewed_series CROSS JOIN LATERAL generate_subscripts(season_sizes, 1) AS season
