@@ -77,3 +77,7 @@ Canlı API 1–101 bölüm dizisini ve altı yeni künye bağlantısını dönd�
 API'nin metin değerli metadata sözleşmesine uyacak biçimde kanıt kayıtları JSON metni olarak saklandı. Canlı katalog, üç dizi sayfası ve iki künye doğrulandı. Tekrar çalıştırmada kayıt değişmedi.
 
 Kalan bölüm numaraları için açık eşleşme bulunamadı. Yeniden dağıtım izni belgelenmiş özgün poster bulunamadı. Operasyon Alesta ve Pera: Gör Beni dahil yeniden bakılan dijital adaylarda yeni yayın kanıtı bulunmadı. Bu turda R2'ye görsel yüklenmedi ve yeni yapım eklenmedi. Tarama burada durdu.
+
+## Yeniden açılan tarama
+
+[213 numaralı aktarım](reviewed-history/trt-archive-review-2026-12-07-213.sql) 1990 yapımı Çocukların Dünyası'nı altı bölüm ve Ahmet Soner'in senarist künyesiyle ekledi. İKSV kataloğu televizyon yayınını, senarist söyleşisi yılı, dönem profili altı bölümü doğruluyor. Tatlı Çarşamba'nın ikinci sezonu 22 Ekim 1980 akışıyla en az iki bölüme ulaştı. Canlı API iki yapımın bölüm adetlerini döndürdü, sayfalar HTTP 200 verdi ve ikinci çalıştırmada kayıt değişmedi. [İKSV kataloğu](https://catalogues.iksv.org/film_katalog_1996_high_res.pdf#page=70) · [Senarist söyleşisi](https://www.tersninja.com/bir-senarist-ve-turk-sinemasi-2-ahmet-soner-bolum-2/) · [22 Ekim akışı](https://www.gastearsivi.com/gazete/tele_magazin/1980-10-20/16)
