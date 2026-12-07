@@ -35,3 +35,13 @@ Karma’nın ilk sezonunun 7. bölümü “Noel Babba” canlı API ve web’de 
 - Yeni yapımlarda geçici poster kullanılıyor.
 
 Canlı Türkçe katalogda 1.332 yapım, 1.970 sezon, 43.873 bölüm, 5.325 benzersiz kişi ve 13.194 yapım-kişi bağlantısı var. Kişiler arasında 4.520 oyuncu, 356 yönetmen ve 602 senarist bulunuyor. Roller örtüşebiliyor. Cloudflare R2 üzerinden 863 özgün poster, 2.087 kişi fotoğrafı ve 8.693 bölüm karesi sunuluyor.
+
+## Açık künye kayıtlarının yeniden kontrolü
+
+[208 numaralı aktarım](reviewed-history/trt-archive-review-2026-12-07-208.sql) Ana'ya beş oyuncu, Mini Mini Büyükler ve Mahmut Mangal'a birer yönetmen bağlantısı ekledi. Canlı API tüm bağlantıları döndürdü, üç dizi sayfası HTTP 200 verdi. Sorgu tekrar çalıştırıldığında sıfır kayıt güncellendi.
+
+- Mini Mini Büyükler için 27 Şubat 1993 yayınına ilişkin dönem haberi var, özgün bölüm sırası belirsiz. [Cumhuriyet](https://egazete.cumhuriyet.com.tr/en/catalog/192/1993/2/24/10)
+- Mahmut Mangal için 24 Mayıs 1980 TRT akışı var, toplam bölüm sayısı kaynaklarda çelişkili. [Tele Magazin](https://www.gastearsivi.com/gazete/tele_magazin/1980-05-19/3)
+- Üç numarasız ve yedi kısmi tarihi yapımın bölüm kapsamı açık. Hayatın Romanı ve dijital adaylar için yayın kanıtı, on tarihi yapım için özgün poster gerekiyor.
+
+Aktarım sonrası canlı Türkçe katalog toplamı 1.332 yapım, 1.970 sezon, 43.873 bölüm, 5.328 benzersiz kişi ve 13.201 yapım-kişi bağlantısı. Rol bazında 4.524 oyuncu, 356 yönetmen ve 602 senarist bulunuyor. Roller örtüşebilir.
