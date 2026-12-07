@@ -69,3 +69,11 @@ Sakinler Apartmanı'nın ilk bölümünün adı “Mahmut Sakin İş Başında�
 [211 numaralı aktarım](reviewed-history/trt-archive-review-2026-12-07-211.sql) İnsanlık Hali'ne 100 bölüm ve altı künye bağlantısı ekledi. Cumhuriyet'in art arda iki haftalık yayın akışında 100. ve 101. bölümler açıkça numaralandırılmış. TRT'nin toplam yayın sırası mevcut katalog grubunda korundu. Özgün sezon sınırları ve son bölümün numarası açık. [100. bölüm](https://egazete.cumhuriyet.com.tr/en/catalog/192/1994/06/15/17) · [101. bölüm](https://egazetetest.cumhuriyet.com.tr/katalog/192/1994/6/22/17)
 
 Canlı API 1–101 bölüm dizisini ve altı yeni künye bağlantısını döndürdü. Yapım sayfası HTTP 200 verdi, tekrar çalıştırmada veri değişmedi.
+
+## Son kontrol ve durma noktası
+
+[212 numaralı aktarım](reviewed-history/trt-archive-review-2026-12-07-212.sql), Hanife Hala ve Sakinler Apartmanı'nın ikişer başlığını ve Mahmut Mangal'ın iki tarihli yayın kaydını numarasız arşiv kanıtı olarak sakladı. Hanife Hala'ya Ekmel Hürol, Mahmut Mangal'a senarist Muzaffer İzgü eklendi. [7 Haziran akışı](https://www.gastearsivi.com/gazete/tele_magazin/1980-06-02/3) · [Ekmel Hürol](https://www.gastearsivi.com/gazete/tvde7gun/1979-02-05/7) · [Muzaffer İzgü](https://teis.yesevi.edu.tr/madde-detay/izgu-muzaffer/hale-sert)
+
+API'nin metin değerli metadata sözleşmesine uyacak biçimde kanıt kayıtları JSON metni olarak saklandı. Canlı katalog, üç dizi sayfası ve iki künye doğrulandı. Tekrar çalıştırmada kayıt değişmedi.
+
+Kalan bölüm numaraları için açık eşleşme bulunamadı. Yeniden dağıtım izni belgelenmiş özgün poster bulunamadı. Operasyon Alesta ve Pera: Gör Beni dahil yeniden bakılan dijital adaylarda yeni yayın kanıtı bulunmadı. Bu turda R2'ye görsel yüklenmedi ve yeni yapım eklenmedi. Tarama burada durdu.
