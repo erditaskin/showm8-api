@@ -48,3 +48,19 @@ the compiler limits both the media manifest and SQL to the IDs in that file.
 This permits an explicit refresh of an existing pilot series. The episode
 supplement fills gaps by season and episode number. Gönül Dağı's season boundary
 is confirmed by [TRT 1's season-six finale](https://www.trt1.com.tr/haber/diziler/gonul-dagi-6-haziran-cumartesi-aksami-sezon-finaliyle-izleyici-karsisina-cikacak-31530912).
+
+### Historical batches
+
+`reviewed-history` records the sources used when TVmaze lacks a release date,
+episodes, or credits. The compiler accepts reviewed premiere and cast TSV
+files alongside the existing crew and episode supplements. Only the scoped
+publisher-reviewed list admits records whose TVmaze language is unset.
+The standalone TRT archive transactions cover verified series without a
+usable TVmaze record.
+
+The public credits API reads the catalog relationship tables. PostgreSQL
+enforces unique TVmaze series IDs, season-to-episode foreign keys, and one
+credit for each show, person, role and character. Existing administration
+writes are reflected in the relational catalog within the same transaction.
+Verified cross-source person links keep their evidence in
+`catalog_identity_links`. A matching name alone cannot establish a new alias.

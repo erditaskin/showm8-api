@@ -18,23 +18,32 @@ export const registerAppData = (instance: FastifyInstance, db: ReturnType<typeof
   } }, async (request, reply) => {
     const { name } = request.params;
     const { slug, person } = request.query;
-    if (slug && (name === "credits" || name === "stills")) {
+    if (name === "credits") {
+      const requestedPerson = slug ? undefined : person;
+      const filters = and(
+        slug ? sql`credit.show_slug = ${slug}` : undefined,
+        requestedPerson ? sql`credit.person_id = catalog_canonical_person(${requestedPerson})` : undefined,
+      );
+      const [catalog] = await db.execute<{ value: unknown }>(sql`
+        SELECT coalesce(jsonb_object_agg(show_slug, matches), '{}'::jsonb) AS value
+        FROM (
+          SELECT credit.show_slug, jsonb_agg(jsonb_strip_nulls(jsonb_build_object(
+            'id', coalesce(${requestedPerson ?? null}::text, person.id), 'name', person.name, 'kind', credit.kind,
+            'character', nullif(credit.character, ''), 'source', credit.source,
+            'profile', nullif(person.profile, '{}'::jsonb)
+          )) ORDER BY credit.position, credit.person_id, credit.kind) AS matches
+          FROM catalog_credits AS credit
+          JOIN catalog_people AS person ON person.id = credit.person_id
+          ${filters ? sql`WHERE ${filters}` : sql``}
+          GROUP BY credit.show_slug
+        ) AS filmography
+      `);
+      return catalog?.value ?? {};
+    }
+    if (slug && name === "stills") {
       const [cached] = await db.execute<{ value: unknown }>(sql`
         SELECT jsonb_build_object(${slug}::text, value->${slug}::text) AS value
         FROM app_reference WHERE name=${name} AND value ? ${slug}
-      `);
-      return cached?.value ?? {};
-    }
-    if (person && name === "credits") {
-      const [cached] = await db.execute<{ value: unknown }>(sql`
-        SELECT coalesce(jsonb_object_agg(show_slug, matches), '{}'::jsonb) AS value
-        FROM (
-          SELECT group_key AS show_slug, jsonb_agg(entry ORDER BY position) AS matches
-          FROM app_reference, jsonb_each(value) AS groups(group_key, group_value),
-            jsonb_array_elements(group_value) WITH ORDINALITY AS rows(entry, position)
-          WHERE name='credits' AND entry->>'id'=${person}
-          GROUP BY group_key
-        ) AS filmography
       `);
       return cached?.value ?? {};
     }

@@ -1,4 +1,5 @@
-import { type AnyPgColumn, boolean, index, integer, jsonb, pgEnum, pgTable, primaryKey, text, timestamp, uuid } from "drizzle-orm/pg-core";
+import { sql } from "drizzle-orm";
+import { type AnyPgColumn, boolean, foreignKey, index, integer, jsonb, pgEnum, pgTable, primaryKey, text, timestamp, uniqueIndex, uuid } from "drizzle-orm/pg-core";
 
 export const supportedLanguages = ["tr", "en"] as const;
 export const language = pgEnum("supported_language", supportedLanguages);
@@ -35,7 +36,7 @@ export const shows = pgTable("shows", {
   featuredSeason: integer("featured_season").notNull(),
   featuredEpisode: integer("featured_episode").notNull(),
   metadata: jsonb().$type<{ synopsis?: string; synopsisEn?: string; posterSmall?: string; genre?: string; country?: string; status?: string; collection?: string; language?: string }>().notNull(),
-});
+}, (table) => [uniqueIndex("shows_tvmaze_id_unique").on(sql`substring(${table.metadata}->>'sourceUrl' from '^https://www\\.tvmaze\\.com/shows/([0-9]+)')`)]);
 
 export const seasons = pgTable("seasons", {
   showSlug: text("show_slug").notNull().references(() => shows.slug, { onDelete: "cascade" }),
@@ -47,7 +48,39 @@ export const episodes = pgTable("episodes", {
   season: integer().notNull(),
   number: integer().notNull(),
   title: text().notNull(),
-}, (table) => [primaryKey({ columns: [table.showSlug, table.season, table.number] })]);
+}, (table) => [
+  primaryKey({ columns: [table.showSlug, table.season, table.number] }),
+  foreignKey({ columns: [table.showSlug, table.season], foreignColumns: [seasons.showSlug, seasons.number] }).onDelete("cascade"),
+]);
+
+export const catalogPeople = pgTable("catalog_people", {
+  id: text().primaryKey(),
+  name: text().notNull(),
+  profile: jsonb().notNull(),
+});
+
+export const catalogPersonAliases = pgTable("catalog_person_aliases", {
+  alias: text().primaryKey(),
+  personId: text("person_id").notNull().references(() => catalogPeople.id, { onDelete: "cascade" }),
+});
+
+export const catalogIdentityLinks = pgTable("catalog_identity_links", {
+  alias: text().primaryKey(),
+  personId: text("person_id").notNull(),
+  source: text().notNull(),
+});
+
+export const catalogCredits = pgTable("catalog_credits", {
+  showSlug: text("show_slug").notNull().references(() => shows.slug, { onDelete: "cascade" }),
+  personId: text("person_id").notNull().references(() => catalogPeople.id, { onDelete: "cascade" }),
+  kind: text().notNull(),
+  character: text().notNull().default(""),
+  source: text(),
+  position: integer().notNull(),
+}, (table) => [
+  primaryKey({ columns: [table.showSlug, table.personId, table.kind, table.character] }),
+  index("catalog_credits_person_idx").on(table.personId, table.showSlug),
+]);
 
 export const appSettings = pgTable("app_settings", {
   name: text().primaryKey(),

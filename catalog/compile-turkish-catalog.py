@@ -20,7 +20,7 @@ if publisher_file.exists():
 snapshots = [json.loads(file.read_text()) for file in sorted(cache.glob("show-*.json"))]
 snapshots = [show for show in snapshots if show["id"] in publisher_crew or show["id"] not in pilot]
 snapshots = [show for show in snapshots if (not publisher_crew or show["id"] in publisher_crew)
-             and show["language"] == "Turkish"
+             and (show["language"] == "Turkish" or (show["id"] in publisher_crew and show["language"] is None))
              and show["type"] in {"Scripted", "Animation"}]
 
 def folded(text):
@@ -94,6 +94,8 @@ for entries in current_credits.values():
 reviewed_crew_ids = {
     (93852, "director", "Hilal Saral"): "pilot-hilal-saral",
     (95725, "writer", "Sema Ergenekon"): "pilot-sema-ergenekon",
+    (58934, "director", "Serdar Akar"): "pilot-serdar-akar",
+    (80830, "writer", "Bahadır Özdener"): "pilot-bahadir-ozdener",
 }
 used_slugs = {item["slug"] for item in catalog}
 by_title = {(folded(item["title"]), item["year"]): item for item in catalog}
@@ -108,6 +110,11 @@ genre_labels = {
     "Romance": ("Romantik", "romance"), "Action": ("Aksiyon", "action"), "Fantasy": ("Fantastik", "fantasy"),
 }
 report = Counter()
+publisher_premieres = {}
+premieres_file = cache / "publisher-premieres.tsv"
+if premieres_file.exists():
+    with premieres_file.open() as file:
+        publisher_premieres = {int(sid): (date, source) for sid, date, source in csv.reader(file, delimiter="\t")}
 publisher_episodes = defaultdict(list)
 publisher_cast = defaultdict(list)
 cast_file = cache / "publisher-cast.tsv"
@@ -142,7 +149,8 @@ for show in sorted(snapshots, key=lambda item: item["id"]):
             episodes[key] = ep
             report["publisher episodes"] += 1
     aired = [item["airdate"] for item in episodes.values() if item.get("airdate")]
-    date = show.get("premiered") or min(aired, default="")
+    reviewed_date, premiere_source = publisher_premieres.get(sid, ("", ""))
+    date = show.get("premiered") or reviewed_date or min(aired, default="")
     if not re.match(r"^\d{4}-", date):
         report["no premiere year"] += 1
         continue
@@ -169,6 +177,8 @@ for show in sorted(snapshots, key=lambda item: item["id"]):
                      | {key[0] for key in episodes})
     metadata = {"providerId": str(sid), "sourceUrl": source, "sourceLicense": "CC BY-SA",
                 "language": "tr", "genre": genre_id, "posterSmall": small}
+    if reviewed_date and date == reviewed_date:
+        metadata.update({"premiereDate": reviewed_date, "premiereSourceUrl": premiere_source})
     country = ((show.get("network") or show.get("webChannel") or {}).get("country") or {}).get("code")
     if country:
         metadata["country"] = country.lower()
@@ -254,6 +264,9 @@ for show in sorted(snapshots, key=lambda item: item["id"]):
                                if entry["kind"] == kind and folded(entry["name"]) == folded(label)}
                 if not matches:
                     matches = existing_crew[(folded(label), kind)]
+                if not matches:
+                    matches = {entry["id"] for entry in role_rows.values()
+                               if folded(entry["name"]) == folded(label)}
                 reviewed_id = reviewed_crew_ids.get((sid, kind, label))
                 if reviewed_id in matches:
                     matches = {reviewed_id}
